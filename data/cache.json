@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T06:42:01+00:00",
+  "checked_at": "2026-12-02T06:43:19+00:00",
   "seed_date": "2026-12-01",
   "status": [
     {
@@ -41,7 +41,7 @@
     {
       "name": "국내 뉴스 · 국내 유리 전문지",
       "state": "ok",
-      "count": 26,
+      "count": 27,
       "detail": "검색 RSS 후보; 원문 미검증"
     },
     {
@@ -53,7 +53,7 @@
     {
       "name": "국내 뉴스 · 국내 첨단유리·산업",
       "state": "ok",
-      "count": 26,
+      "count": 10,
       "detail": "검색 RSS 후보; 원문 미검증"
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "해외 뉴스 · 해외 유리 전문지",
       "state": "ok",
-      "count": 21,
+      "count": 14,
       "detail": "검색 RSS 후보; 원문 미검증"
     },
     {
@@ -77,7 +77,7 @@
     {
       "name": "해외 뉴스 · 해외 첨단유리·산업",
       "state": "ok",
-      "count": 28,
+      "count": 25,
       "detail": "검색 RSS 후보; 원문 미검증"
     },
     {
@@ -112,9 +112,9 @@
     },
     {
       "name": "국내 채용 · 한국재료연구원 공식 게시판",
-      "state": "ok",
-      "count": 2,
-      "detail": "공고·검색 후보; 실제 접수 상태 미확인"
+      "state": "error",
+      "count": 0,
+      "detail": "HTTPError · 기존 후보 유지"
     },
     {
       "name": "국내 채용 · 유리·세라믹",
@@ -149,8 +149,8 @@
     {
       "name": "펀딩 · 등록 프로그램 공식 페이지",
       "state": "partial",
-      "count": 15,
-      "detail": "15/18 페이지 확인 · 내용 변경 감지; 세부 필드 자동 검증 아님"
+      "count": 14,
+      "detail": "14/18 페이지 확인 · 내용 변경 감지; 세부 필드 자동 검증 아님"
     },
     {
       "name": "펀딩 · IRIS 사업공고",
@@ -184,7 +184,7 @@
     },
     {
       "name": "펀딩 · DAAD Korea DB",
-      "state": "ok",
+      "state": "error",
       "count": 0,
       "detail": "공식 상세 신규 후보 0건 / 링크 0건; 동적·첨부 공고는 누락 가능"
     },
@@ -702,7 +702,7 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-02T06:42:01+00:00",
+      "first_seen": "2026-12-02T06:43:19+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -716,7 +716,7 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-02T06:42:01+00:00",
+      "first_seen": "2026-12-02T06:43:19+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -730,7 +730,7 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-02T06:42:01+00:00",
+      "first_seen": "2026-12-02T06:43:19+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -759,7 +759,7 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-02T06:42:01+00:00",
+      "first_seen": "2026-12-02T06:43:19+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -773,7 +773,7 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-02T06:42:01+00:00",
+      "first_seen": "2026-12-02T06:43:19+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -787,7 +787,7 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-02T06:42:01+00:00",
+      "first_seen": "2026-12-02T06:43:19+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -801,7 +801,7 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-02T06:42:01+00:00",
+      "first_seen": "2026-12-02T06:43:19+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -815,7 +815,7 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-02T06:42:01+00:00",
+      "first_seen": "2026-12-02T06:43:19+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -829,7 +829,7 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-02T06:42:01+00:00",
+      "first_seen": "2026-12-02T06:43:19+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -845,7 +845,7 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-02T06:42:01+00:00",
+      "first_seen": "2026-12-02T06:43:19+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     }
   ],
@@ -1355,7 +1355,7 @@
       "news_topics": [
         "industry"
       ],
-      "note": "국내 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "note": "국내 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
       "kind": "discovery",
       "priority": "원문 확인",
       "first_seen": "2026-12-02T06:42:01+00:00"
@@ -1890,6 +1890,24 @@
       "first_seen": "2026-12-02T06:42:01+00:00"
     },
     {
+      "id": "news:b31d4b2232b4edac21ac2277",
+      "title": "“적자 늪 빠진 유리부문?…SGC에너진 ‘2029년 AI DC’ 메가 호재가 기다린다”",
+      "source": "뉴스퀘스트",
+      "source_url": "https://www.newsquest.co.kr",
+      "source_type": "언론·기타 공개 매체",
+      "region": "kr",
+      "date": "2026-10-23",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80TGVLTVd2Y2pRS0FVblVxU3RzYzRnSjliMVVlaUVkVGdRMEtTVms5WlRUYzNidlRJZDJzWjBXampuYS0xaURlZ1FIc1JHQTNyZnphN3Z6ZmdiLWVtSmFEckQ2b2t3cFhfSWM4UDRVYw?oc=5",
+      "topics": [],
+      "news_topics": [
+        "ai"
+      ],
+      "note": "국내 저탄소·용융 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
       "id": "news:751a3b9742535c5663ba38a2",
       "title": "[단독] DMS \"반도체 유리기판 장비 시장 진출\"",
       "source": "한국경제",
@@ -2049,10 +2067,29 @@
       "news_topics": [
         "industry"
       ],
-      "note": "국내 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "note": "국내 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
       "kind": "discovery",
       "priority": "원문 확인",
       "first_seen": "2026-12-02T06:42:01+00:00"
+    },
+    {
+      "id": "news:49151347a67d093ff5db9d4b",
+      "title": "(주)예림지엠에스, 중국 대형 판유리 가공 공장 자동화 현장 시찰",
+      "source": "유리건장",
+      "source_url": "https://www.newsglass.co.kr",
+      "source_type": "산업·학술 전문매체",
+      "region": "kr",
+      "date": "2026-10-13",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50UVloVXNObUUtUi1PZFB5NmdVZTRDQ1JOeUhPTDhnRGNhNjExUHlUZTZQN3ZHVllPUlhteTE3UHNNODJ1dzJ3WU5DcFRqRlV4emMtbXJNelZWSVRFS3hTQUx4bVBCNUJ0YnpWYlN3?oc=5",
+      "topics": [],
+      "news_topics": [
+        "ai",
+        "industry"
+      ],
+      "note": "국내 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
     },
     {
       "id": "news:d1230e71be0eeae54424a9e8",
@@ -2215,7 +2252,7 @@
       "news_topics": [
         "other"
       ],
-      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "note": "해외 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
       "kind": "discovery",
       "priority": "원문 확인",
       "first_seen": "2026-12-02T06:42:01+00:00"
@@ -2311,6 +2348,78 @@
       "first_seen": "2026-12-02T06:42:01+00:00"
     },
     {
+      "id": "news:254e73b151b30082a1570859",
+      "title": "Vetropack Italia Offers Customised Glass Packaging for Premium Brands",
+      "source": "Glassglobal",
+      "source_url": "https://www.glassglobal.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU0pFN2FNOG1KR29tNDM1U1ZMd3FsdjhSSFc0TXZRWHAwTVBKb20tUXJyVGFVaGV2eTFSV1Uzc0JyZE1XNkJsWDFLWDNMeGpnS0ROYk42aWwtV3hPd3JQSFNmd1pIempReWlmNjhUWDlVNGtMLTc1NlBnTTdCa3pOeTdFQ1o3RnliZFhVQnByZHBEaU9XZTRLaFlsVHBXZzVzQlNaeEt6YzNkRTZPYVNEU2p6MA?oc=5",
+      "topics": [],
+      "news_topics": [
+        "advanced"
+      ],
+      "note": "해외 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
+      "id": "news:4773516896403a9a5a4d5e55",
+      "title": "Inspection Systems showcases Eagle-I, IQ and TG for flat glass production",
+      "source": "Glassglobal",
+      "source_url": "https://www.glassglobal.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUzJ6UzBIN0JBNV9ka2pIZHh1TWVXMWhIbm5uMDEtMWxfYnU5YUU1QXY5eExUajhQN0dBbEkxMFBWUjdSM0pqWUtuXzIzSnVQbW5pUFZLWmpvRGFBMnBrTDJIOERoZ0d4Nl94emJJdWxMeWx1XzU0QVNRSmJsdVZpcDlUUzduYkxITXFNRlAxWjJvUFUtLS1hMmNXcGludGZXanI1WEttUm9WYm1GMFlJZ0E0UDBfUk0?oc=5",
+      "topics": [],
+      "news_topics": [
+        "industry"
+      ],
+      "note": "해외 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
+      "id": "news:444b33d8f6568c1c52b195fb",
+      "title": "Falorni Tech secures Azerbaijan glass project",
+      "source": "Glass International",
+      "source_url": "https://www.glass-international.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV0M3SXlfR25tOUc0aGRBSEtLQmR2d0F0WElVY0kxRlBPSGFwMDh6Y0hJbFdiR0VTZElGcFFwNHh6VllsQ2Mwc3g0bEtPOUVELXFfODM2S2RQdFdaZWpwa2FRZ1pRMFl2NmlsVmwyakJRWnpjSGRrMUZXUmVGUDJNV3d4RGU5Z1F2aUZ3VHd2bw?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 용융·저탄소 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
+      "id": "news:b4b821202050793cc4c9f1a5",
+      "title": "Nippon Electric Glass Co., Ltd. (NPPEY) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "source_url": "https://ca.finance.yahoo.com",
+      "source_type": "언론·기타 공개 매체",
+      "region": "global",
+      "date": "2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40OEhYYVhCcUlFbGFmZ09FdmlLVXZwTjBuS3RMTFBaUDRNWlpYd3d0aDZSMHNOU0Z6S1A4X0huNmtncGxqT1N2VG5WOUFjWVdsc2ZGbzJTTmhTV0pjSzlZcnBtZWNkVzA?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
       "id": "news:5a666e1a09b3304b051aa4f3",
       "title": "Electrifying DIY Hacks: Batteries, Glass Melting & Car Tricks!",
       "source": "Yahoo",
@@ -2383,6 +2492,42 @@
       "kind": "discovery",
       "priority": "원문 확인",
       "first_seen": "2026-12-02T06:42:01+00:00"
+    },
+    {
+      "id": "news:5666906f7fc5a81d99199610",
+      "title": "HORN Glass Industries will be exhibiting at UzGlass Expo",
+      "source": "GlassOnline.com",
+      "source_url": "https://www.glassonline.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-11-26",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTFBrQUtqdnY1LWFzaW9UaU9BcDd4TVcyOU5PckJjUFIxdWo2N2lYS2R5MDRNZTdrZzNlM0VTMmZ0RWRRdi1icU02Z1dobE5aVS1zNmR5N1ZQWjNEaWpKcmFVOXhVUTczUHhyb1pTNFNvY3BXZFgyYzZaaXRtWmdPc0hodU42ZVpsSWx0d1dn?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
+      "id": "news:d9835bd9a4cb41e5ccfbdc49",
+      "title": "HORN Glass Industries to Exhibit at UzGlass Expo 2026 in Tashkent",
+      "source": "glassonweb.com",
+      "source_url": "http://www.glassonweb.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-11-26",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS0VtZnlGcEJFV24wXzM3UVhnT1hNMFRXMlZ0cF9oZUF4RVYzWE81SG9hU3RNWkYyeVJqQ2lWMDRKOGtORXBnYjdwRTY3cEdTY1dUUlczSjJ2UUhFMnZMUHdyTVFDd3k4M2NVZS1wdG45WnlpZ3ROV2tNVDgxZXN0aWx6V2xHOGJIbl9RYXlsZDg?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 용융·저탄소 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
     },
     {
       "id": "news:e8125c669196dbf383949c3f",
@@ -2512,6 +2657,43 @@
       "first_seen": "2026-12-02T06:42:01+00:00"
     },
     {
+      "id": "news:59acb659776ca342ff74cc9e",
+      "title": "Gulbrandsen acquires IMACA’s glass coating business",
+      "source": "Glass International",
+      "source_url": "https://www.glass-international.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-11-24",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS29HYy1TRnVBdVI4RnFwUW5pbDFaTmd4NWpLSHY5NkJ5aHJka2JiZTJRRzVZS0VuUmZKQ3pENTh2aG9BYUlTeHN3d05IUWZ1VHlEQ3FXTF91VGVkUUk3T19UckZ4MHNkRXFqY1hoNTJQd1JVQzVqNU5zeU8xVlNubGNlcUxWSUFHYzdZalhESnI0MzRIQUE?oc=5",
+      "topics": [],
+      "news_topics": [
+        "industry"
+      ],
+      "note": "해외 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
+      "id": "news:9db75a1c2d38c77f308c326c",
+      "title": "Research projects investigate climate-friendly glass production",
+      "source": "Glass International",
+      "source_url": "https://www.glass-international.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-11-24",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2xVdHBkNkJ4Z1dNT1pQcUFvanlHYWVUb0FURW1TR3dSbVZOeGpRZlkxT3BaWVBYTDlvQ1FsWkd2Yk1GR2djTUtPYV9iZGZlTVUxdEJYSjNPd2dxRmNFdzVIdHJUbzUxdUdKaXl2NDhDSmxPbnFRTFFVWUNIbDZvQ1NGVzlXTjRVQkFGX2Y2VmZNWGYwOGlYMjc4MlpkWXRSeHptcjhfUQ?oc=5",
+      "topics": [],
+      "news_topics": [
+        "industry",
+        "academic"
+      ],
+      "note": "해외 용융·저탄소 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
       "id": "news:4dc4b8977adb577c0691a117",
       "title": "PGP Glass being sold in $1.7B private equity deal",
       "source": "Packaging Dive",
@@ -2567,6 +2749,115 @@
       "first_seen": "2026-12-02T06:42:01+00:00"
     },
     {
+      "id": "news:f9b180ae5bf123621adab84f",
+      "title": "Pilkington: glass in buildings, letting light in and keeping heat out",
+      "source": "GlassOnline.com",
+      "source_url": "https://www.glassonline.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-11-23",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa1RYV1Z3bEp5dmZGbEZHaEVRSTQ3UFNfNHJLeUdQR2F1X1NPQ0lzdXhvUlRlN0RMRkpqQkVKUzhaNUNYVE5xUGFUOHU4ZE56TExMWXpTZnNVeXlETm9TeTlEQkVIM0szREo2ckVhOVh0aUpZS3NCYzl5bHN1Rm15Rk5wUE50OXFvc1BqSVRFRFFIajVNNG1CU2thbGM?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
+      "id": "news:01ae88ab589ea1169bdf7dfa",
+      "title": "PGP Glass to be acquired by Brookfield for $1.7 billion",
+      "source": "Glass International",
+      "source_url": "https://www.glass-international.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-11-23",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaV9jMXg0VVhpdE95eTkyeWo1SnozRmlkZWI4RVlmMHZSR2lXUTVFNEc2LWd0a0FPdHFnd0dKUVc2QWpsNXpuRnZiWmdKRnFFWTR2cUpOcGNIZ1ZNVWlvX2VGZ2loNTBIcDZyM2ZmR09ZbkZia2cyMW9idGJacjBrQUhsaGpMbXVYdWVjVmNDWUFzaWRrZXc?oc=5",
+      "topics": [],
+      "news_topics": [
+        "industry"
+      ],
+      "note": "해외 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
+      "id": "news:6efd67c4e3d5263435279d44",
+      "title": "MSort from Steinert overcomes glass recycling challenges",
+      "source": "Waste Today -",
+      "source_url": "https://www.wastetodaymagazine.com",
+      "source_type": "언론·기타 공개 매체",
+      "region": "global",
+      "date": "2026-11-23",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMjNUbGZPU21XeUdSRE1CM1VoTjNHTExkb0hmbEJzS1A4Z0tBQlBwWDZ3ZWVZVlowT0JxYXpYT3ozczZ1bGN6b1NOamtRWjhsbEJmWDJjSDRGVWpiOS0xYWtqNl9TUVgzYzByQWliem5wYTlsUWtQS2xSSjN4SmVCSFpVY2dWWHFGdkQ3d1diaTJDTll6MDJFeFFualhxTFJhUm14LTN0blVXby1V?oc=5",
+      "topics": [],
+      "news_topics": [
+        "melting"
+      ],
+      "note": "해외 용융·저탄소 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
+      "id": "news:e477015e29bceb0893490dcc",
+      "title": "Brookfield to Acquire PGP Glass, a Leading Global Manufacturer of Specialty Glass Packaging from Blackstone for $1.7 billion",
+      "source": "The Manila Times",
+      "source_url": "https://www.manilatimes.net",
+      "source_type": "언론·기타 공개 매체",
+      "region": "global",
+      "date": "2026-11-23",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNUzc3NnV0Ty1TQnRrbm1fYWJnQjh5RUJEMDdqMldaMHBveGVxeXMzS0RsdjZxclpYendwYmtSNF9kNUIzSkFROVdxS21jaVdmUUY2OGpxV0tPX2ZfWUpoS1lWOUJqdWp5QVNaRGNPd190VVJfUkY5d0hMMzdNLTg5YVFfdkJmOUplYkFDLXR3LWQzSXk3TXhjTWoyUU0zcUVqWWNjbjJxbGtHcVRqRFQ1ZlZZbTM1ckxfTDV2TzFReVRqTnNyaEZGSDl1RnJZTTY0czFCMWZYZVg1TjBLdGFrd1ZubUs0YUF2cnJUS3FZRUhZOC13b010VjNNZEt2ZDRITGVfaUZFSTBVcUpVRkZwYXRfeVVveVBYMFVOdWE5MGvSAaYCQVVfeXFMUDlESGhCRXhGVGZ5Y29ONHpySlREMlI4V0R0WEFHcFYtbHppa2dhenNlczNpNW9mUXpVSDBHTUxvYzk5OFlFZDJuRkVkLUEtSUdCZ3otdkM2bGg5eHRMdWZXcDVUQlVwbFU5bFUzM1NuYUdack00STdPZkQtdWFKSWUycGdzRUMxOFVrdjR5LUl0T0RybWNnbndvVnJFMVBac2NWNGNhck5rT3NZS2VLN3ZKNEx3ZUxvMHFVNDVZSUFTNllmRmRLcmgzdGxUR2hxM0RITGRmLWFkWnFGSWpxRHNpVU9TMDlGZHJaaWlOSEI2dUdob0FxbnVuZTFEa2hjYVlwNUt3Q0Frb29OeWRzRmFtSEd5SE5nai0wZmlvbXlEbmc4T1Vn?oc=5",
+      "topics": [],
+      "news_topics": [
+        "advanced",
+        "industry"
+      ],
+      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
+      "id": "news:257856492f6ddfd3f8e5e52c",
+      "title": "China Glass 2027: digitally driven, new leading quality",
+      "source": "GlassOnline.com",
+      "source_url": "https://www.glassonline.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-11-19",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU1NfOC1nRGtCR2d2TXJOeUFHLUdHNWhnSkZWZldia1NvaXdubXllYTlLS3JBZy1VZ3A0SGtrSU40NHF6RGdQeU03QVlsN095WkRPbVJuSVdhQ29lSDktVWJWYmRCSEJfbGxpQm1lbGhPNU9jV3NFZnJsVFJRT2VEei1OeXRua3JiTXc?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
+      "id": "news:ce2b589492192007e08238ec",
+      "title": "Top 9 Curved Glass for Curtain Wall Manufacturers 2026: Specifications for Building Projects",
+      "source": "The Detroit News",
+      "source_url": "https://www.detroitnews.com",
+      "source_type": "언론·기타 공개 매체",
+      "region": "global",
+      "date": "2026-11-19",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb3BaR2xRSUxZVlBHVU5tTEpVbHR6U21hNGZWYWszS0g0a0tWcVk1bU10WThPUjNvTEczYWZhRTlMUUVwd0wycmM3RkRhWC1SY0R3cXVZcFR3V1MtY3NSUEc5ckIxWG5PQ0drWVdITDRRZ3FOeHBWUElaMVRqTl9VbGl3bjZNWjZUS1cxNGFLUWxaTlJsYl8ybXBlbDJacWxYMVpPczd2MWZtbG5KTmcySEhweGVlYXYyelQwcTlaWHo0WWhrYXpYVnh1ZGl5MmZQZ0lPaEVwdzI1djRVNHlhWg?oc=5",
+      "topics": [],
+      "news_topics": [
+        "industry"
+      ],
+      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
       "id": "news:c308a6782936c62a5277d331",
       "title": "Stara Glass confirms Life Sugar conference agenda",
       "source": "Glass International",
@@ -2583,6 +2874,44 @@
       "kind": "discovery",
       "priority": "원문 확인",
       "first_seen": "2026-12-02T06:42:01+00:00"
+    },
+    {
+      "id": "news:8ef8940ddb15594c3ad36dcc",
+      "title": "'Back to Basics' batch and glass furnace course",
+      "source": "Glass International",
+      "source_url": "https://www.glass-international.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-11-17",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN3RfUnRRMlNTWDltUmpPZF9pY2dyZEF4QV9nVlVVWkRleTh1bFFEdjB6SnFEQ1BncERnbXI5ZjNtS2J3bHZQNTFTUmhndlJqQ01CRUVhV2xQdThTYjlsYmxpbHVTUjQzVFVCV1hvLWFjLVo0NkVCSlM5YjJTVGVJZnNpOGQxTFlxWkktYi10QQ?oc=5",
+      "topics": [
+        "melting"
+      ],
+      "news_topics": [
+        "melting"
+      ],
+      "note": "해외 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
+      "id": "news:ed6971a37c905b48148a8807",
+      "title": "Solarban® Glass Delivers Daylight, Views and Solar Control for Adidas Expansion",
+      "source": "glassonweb.com",
+      "source_url": "http://www.glassonweb.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-11-17",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcWx3ekVBY2pLN1BZVmdNOF9fZ3hRaXk3c09namJta1RydlhvQm5YdGdDRUxLTGY0UnRJR2pDVlJkTkN5WnVDellxTV93MHVvWkVoV3phZUxOemRXbDdrSnRrZXRfZlFQT2FzWnRQNTh6aDRjcm5DbHVfYmUtWUp2dU9KaVM4blREVEpTM3J2UXQ5SzRBNDNnQkdWc3FuckR3bzd2UWRqRjU?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
     },
     {
       "id": "news:7e6b211c95d8d6810bfdddbe",
@@ -3095,6 +3424,24 @@
       "first_seen": "2026-12-02T06:42:01+00:00"
     },
     {
+      "id": "news:79cadbe366233a4fdb42a0ff",
+      "title": "Glass Cells of Atoms Offer a New Path to Smarter, Cheaper Sensors",
+      "source": "Tech Briefs",
+      "source_url": "https://www.techbriefs.com",
+      "source_type": "언론·기타 공개 매체",
+      "region": "global",
+      "date": "2026-10-30",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNai1iOGpzdklnWU9Iay11Vmo5QlVYODk2bzVKTDFXdFduaFZ1Z3Z3eXJHSmJybG0tNWZLRnV5LTlTZW1odHlZR21iVzNwRjJpb3BveS1pS1dYT2s4UzNPZHZBUFE2MGc1bHp3NENpNDE3TWMwZ0xyTDNOdlUtV0RSTXpiblZZM25kWlV3REFTVHlUUjRtbElVbXVjcGVCcGh6LUFwYngxc3BxWDlCNl9CTk02MndSN0VWR2hjR2ZDSFk?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
       "id": "news:88359d60ca9bf7af97fdb206",
       "title": "Glass Substrates Open the Window to Advancing AI Chip Packaging",
       "source": "Lam Research Newsroom",
@@ -3168,6 +3515,24 @@
       "first_seen": "2026-12-02T06:42:01+00:00"
     },
     {
+      "id": "news:601b7435c236efef788bc0db",
+      "title": "Corning’s American Tradition of Knowledge in Materials Science",
+      "source": "Bismarck Brief",
+      "source_url": "https://brief.bismarckanalysis.com",
+      "source_type": "언론·기타 공개 매체",
+      "region": "global",
+      "date": "2026-10-28",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZFk2eWpoUWNLMDV5MnRqUllWZXNwS1luVVppYkJPT2ZacVYyRFV6alRMbnQ2b21rTTkxbmVZWU4zNk82eTVjMUMwUXkyYTJOMTV3SE1ONllBYXdmRFY2RnByNXI4OWRrOFpjeFl1TzFtYVAxd1VUQWZ3Q2xlYjlzM2Jsaw?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
       "id": "news:e8e67d167f93c5bce415d94f",
       "title": "Ceramic stoves: An alternative to conventional fireplaces",
       "source": "The American Ceramic Society",
@@ -3186,6 +3551,24 @@
       "first_seen": "2026-12-02T06:42:01+00:00"
     },
     {
+      "id": "news:f795a07bf3ba9fb1201e49ee",
+      "title": "Sorg marks 50 years of glass conditioning",
+      "source": "Glass International",
+      "source_url": "https://www.glass-international.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-10-27",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ3ByLUJyUTNWYVdoN25kd25mVllBODFKWGdQTFBnOVp5TU9iTWhlVGpsb0VQUFlXZ0RscHB5ejFxbC13VDNseXZpSC1sajZ4RjRRUFZMQXNYb3FwY21CNE43OWZNSmJyRGdlcl9uS1ZVWU9zNVJNUzI4bm91cVRZbkpuV09KeERpVGljS010MA?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 용융·저탄소 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
       "id": "news:59100e8a796fff8635925087",
       "title": "Solar PV Glass Market Size, Share | Growth Report [2034]",
       "source": "Fortune Business Insights",
@@ -3202,6 +3585,24 @@
       "kind": "discovery",
       "priority": "원문 확인",
       "first_seen": "2026-12-02T06:42:01+00:00"
+    },
+    {
+      "id": "news:1cfd862ba202f59f9f9e1722",
+      "title": "\"The best greenhouse glass isn't always the one with the highest light transmission\"",
+      "source": "FloralDaily",
+      "source_url": "https://www.floraldaily.com",
+      "source_type": "언론·기타 공개 매체",
+      "region": "global",
+      "date": "2026-10-26",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcDljY1pwcHd0RTRROWU4UjN6RjFIOXF1c04xcURaX2FXT3VRQ2hQeFYyR2xSY1AwR2FCaEl4SWNudi1ELWpGS1BvVDRWOEZweW1HVHpvWV81Z2xKZXBxSFBCTVNiN0JoY29IcnNUQ0w5c2NhcGxPcVZSREUzLUkzSnEwX1ZXTzZjVjQ3elBXS2NtZzNpckhNTFBpNW13MDhBS2FfcjdYV3hOX2RkV0FTOFdQMEdHSEVYTFlEa0FIcHNEbllrN1E?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
     },
     {
       "id": "news:6fee1ff6605bbbc428f74510",
@@ -3296,6 +3697,24 @@
       "first_seen": "2026-12-02T06:42:01+00:00"
     },
     {
+      "id": "news:15aaf20a2ff6ffa2d8a3ff37",
+      "title": "Shaping a smarter, more sustainable future for glass manufacturing",
+      "source": "Glass International",
+      "source_url": "https://www.glass-international.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-10-12",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWlRlZmNhcHNNQ1YzdE8wUlBrRTBUakhGRHVKR2tqUU9PdGdhS0liUkhSV3F0eW9IYTZwQnJZV2Q3MWc5d1R6dXg2YXVrN3F4aThOWnRIeUFkaFVnQmZVazFFQWYxRHFyVVpNTGUxNGpfc25iWnNtaUNXb3I3OUpPN2ZleFk0UE9RcmxuTmNwdmU2Rlg4ZGNPZ1F2bzk4WkZDRWJ2U0FnRjJBOXVO?oc=5",
+      "topics": [],
+      "news_topics": [
+        "industry"
+      ],
+      "note": "해외 용융·저탄소 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
       "id": "news:a55a5a641bd62d446e8ab888",
       "title": "Host Your Next Event at Glass Futures.",
       "source": "Glass Futures",
@@ -3332,6 +3751,42 @@
       "first_seen": "2026-12-02T06:42:01+00:00"
     },
     {
+      "id": "news:68c7276feb868f73972f9f41",
+      "title": "ECTC 2026: Corning Low-Loss Glass Waveguides for CPO",
+      "source": "Simple Tech Trend",
+      "source_url": "https://www.simpletechtrend.com",
+      "source_type": "언론·기타 공개 매체",
+      "region": "global",
+      "date": "2026-10-07",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRHFMNTV1eTV2ZmZiMHdxU21jQ2otNkNDS2k4cGNoa0loRXZrMHMxb2ZzdG0zbl94N0NHWGMxMEJKUHZmTkdMTTJKQVJxOS0tdGw0UnpKdEZXLVpKc3JNVVFZNm9XSXJTMnJZU3c1QVYzelBELWgyNlMtR01oc1dlOEtTMndlOGhVMEIyQjZ4Y2FMbzBTWVJZZ0IwQlg2OWVRc3lfTHVCd0FsV3Vac3ZVNmh4SThjT1I1Q09ORHJsY2RMN2lhNXQ1ZGxBN0JrMmRCNEwwMjdn?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
+      "id": "news:6d887fefeee4fcad56e0d4aa",
+      "title": "It’s an Ambush: How Ballistic Glass Redefines Patrol Vehicle Safety",
+      "source": "Police Magazine",
+      "source_url": "https://www.policemag.com",
+      "source_type": "언론·기타 공개 매체",
+      "region": "global",
+      "date": "2026-10-06",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVZYMl9EOG05RHFMR1lONlNUQnZOM0oxbFhNM25pYk1pdWl1ckMxRUdhMEpVMnVIZG82a3N0RjVZSnJKdjBPZ2R5N3d4c2hIcF9uSmpLMXNDRHNjV1R4cWRFZTlaVGdWY2pQOFBNdGRxY3F2cmhHS2k1WkFfSEs4SEsyZFM5b1NEdm83S1oySmdiLXJfOThicmFFVG1QZ0RPV0E?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
       "id": "news:cd30a7a21b451e84bf2a0e43",
       "title": "We Tested 24 Pairs of Blue Light Glasses—These 9 Offered the Best Fit and Clarity During Screen Time",
       "source": "Health.com",
@@ -3348,6 +3803,24 @@
       "kind": "discovery",
       "priority": "원문 확인",
       "first_seen": "2026-12-02T06:42:01+00:00"
+    },
+    {
+      "id": "news:64d84e76807c97cdefc0b280",
+      "title": "Illuminated Automotive Glass Roof Is the Highlight at Kuraray—Featuring Innovative SkyViera® Film",
+      "source": "glassonweb.com",
+      "source_url": "http://www.glassonweb.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-10-05",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaEl6c1VoNk5fUHRBRHpFaVpsNWtDYjFScGg3WGswci1lems0ZXg1bzJsZGVUVVJMTV9OTVdEQVVkVXZrbHZLbzQ1b1RHc19zYl9kV2tsNmZ3MmZ5X2dkZlRVVHJPVnRGVFUtTXl1TmcxVHd4MkpycVdIM1MyUGRuN1NCc08tYmxyLVhuc3BQRG44ZXRESTRHU3JLUTVmM2FQYnBjejhiTENXQ093Z2phem9IZ0xYcTd5N2c?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:43:19+00:00"
     }
   ],
   "events": [
@@ -3604,7 +4077,7 @@
       "checked_at": "2026-12-02",
       "kind": "curated",
       "recurring": true,
-      "source_check": "ok",
+      "source_check": "error",
       "last_attempt": "2026-12-02",
       "last_checked": "2026-12-02",
       "changed": false
