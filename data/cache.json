@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T06:12:04+00:00",
+  "checked_at": "2026-12-02T06:18:35+00:00",
   "seed_date": "2026-12-01",
   "status": [
     {
@@ -40,57 +40,57 @@
     },
     {
       "name": "뉴스 탐색 · 유리 산업",
-      "state": "error",
+      "state": "ok",
       "count": 0,
-      "detail": "HTTPError · 이전 결과 유지"
+      "detail": "검색 RSS; 원문 미검증"
     },
     {
       "name": "뉴스 탐색 · 소재 AI",
-      "state": "error",
+      "state": "ok",
       "count": 0,
-      "detail": "HTTPError · 이전 결과 유지"
+      "detail": "검색 RSS; 원문 미검증"
     },
     {
       "name": "뉴스 탐색 · 학회·연구자",
-      "state": "error",
+      "state": "ok",
       "count": 0,
-      "detail": "HTTPError · 이전 결과 유지"
+      "detail": "검색 RSS; 원문 미검증"
     },
     {
       "name": "국내 채용 · 한국재료연구원 공식 게시판",
-      "state": "ok",
-      "count": 2,
-      "detail": "공고·검색 후보; 실제 접수 상태 미확인"
+      "state": "error",
+      "count": 0,
+      "detail": "HTTPError · 기존 후보 유지"
     },
     {
       "name": "국내 채용 · 유리·세라믹",
-      "state": "error",
+      "state": "ok",
       "count": 0,
-      "detail": "HTTPError · 기존 후보 유지"
+      "detail": "공고·검색 후보; 실제 접수 상태 미확인"
     },
     {
       "name": "국내 채용 · 반도체·디스플레이",
-      "state": "error",
+      "state": "ok",
       "count": 0,
-      "detail": "HTTPError · 기존 후보 유지"
+      "detail": "공고·검색 후보; 실제 접수 상태 미확인"
     },
     {
       "name": "국내 채용 · 소재 AI·공정",
-      "state": "error",
-      "count": 0,
-      "detail": "HTTPError · 기존 후보 유지"
+      "state": "ok",
+      "count": 1,
+      "detail": "공고·검색 후보; 실제 접수 상태 미확인"
     },
     {
       "name": "국내 채용 · 공공 연구기관",
-      "state": "error",
+      "state": "ok",
       "count": 0,
-      "detail": "HTTPError · 기존 후보 유지"
+      "detail": "공고·검색 후보; 실제 접수 상태 미확인"
     },
     {
       "name": "국내 채용 · 고온·친환경 공정",
-      "state": "error",
+      "state": "ok",
       "count": 0,
-      "detail": "HTTPError · 기존 후보 유지"
+      "detail": "공고·검색 후보; 실제 접수 상태 미확인"
     }
   ],
   "papers": [
@@ -582,7 +582,7 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-02T06:12:04+00:00",
+      "first_seen": "2026-12-02T06:18:35+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -596,7 +596,7 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-02T06:12:04+00:00",
+      "first_seen": "2026-12-02T06:18:35+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -610,7 +610,7 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-02T06:12:04+00:00",
+      "first_seen": "2026-12-02T06:18:35+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -639,7 +639,7 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-02T06:12:04+00:00",
+      "first_seen": "2026-12-02T06:18:35+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -653,7 +653,7 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-02T06:12:04+00:00",
+      "first_seen": "2026-12-02T06:18:35+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -667,7 +667,7 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-02T06:12:04+00:00",
+      "first_seen": "2026-12-02T06:18:35+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -681,7 +681,7 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-02T06:12:04+00:00",
+      "first_seen": "2026-12-02T06:18:35+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -695,7 +695,7 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-02T06:12:04+00:00",
+      "first_seen": "2026-12-02T06:18:35+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -709,7 +709,7 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-02T06:12:04+00:00",
+      "first_seen": "2026-12-02T06:18:35+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -725,7 +725,7 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-02T06:12:04+00:00",
+      "first_seen": "2026-12-02T06:18:35+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     }
   ],
@@ -762,6 +762,19 @@
       "priority": "직무기술서 확인",
       "note": "기관 공식 게시판 등록 공고. 모집 분야, 박사학위 요건, 마감 및 현재 접수 여부는 원문에서 확인.",
       "first_seen": "2026-12-02T06:12:04+00:00"
+    },
+    {
+      "id": "kr:news:f3ea7c6027d53be3bf37c2c6",
+      "title": "LG이노텍, 구미 반도체기판 생산기술·제품개발 경력사원 모집 - 잡포스트",
+      "source": "잡포스트 · 검색 RSS",
+      "date": "2026-11-06",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6VDlzVkk2TzAtR2pfZ0NVVnA4ZTZHbzNoWkdvSUpPOTlrdnktSkRRaFNHYXAteTBMSnpvUDhSd21iVHZxMTBjS3Y1enhGck13UjlNRlYtUk5mRG1vallVdlduTWZIYkIwT09WS19R0gFyQVVfeXFMTm5iUkJPN0FRZGcwT2lsNmh0SklWeFpWTkRnd3BqMmlpbnBLVHhsd0JsdHMxME5wajRwV3hDV1dGcldJeF9wN2hmaDBMNjQtMXRwR2lweHY0SXoxd01vaEoxSHBKN1ktR3VkeGRQelo4enJR?oc=5",
+      "topics": [],
+      "category": "반도체·디스플레이",
+      "kind": "discovery",
+      "priority": "공식 공고 확인",
+      "note": "채용 관련 기사·검색 후보 (날짜는 기사 게시일). 실제 공고/현재 모집 여부/학위 요건/근무지/마감은 공식 채용 사이트에서 확인.",
+      "first_seen": "2026-12-02T06:18:35+00:00"
     },
     {
       "id": "kr:example:kicet202610",
