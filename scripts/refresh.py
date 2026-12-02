@@ -4,6 +4,7 @@ import argparse, datetime as dt, hashlib, html, json, re, time, urllib.parse, ur
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from html.parser import HTMLParser
+from concurrent.futures import ThreadPoolExecutor
 ROOT=Path(__file__).resolve().parents[1]
 CFG=json.loads((ROOT/'data/config.json').read_text())
 SEED=json.loads((ROOT/'data/seed.json').read_text())
@@ -74,18 +75,115 @@ def feed_jobs():
         out.append({'id':'job:'+str(x.get('id') or u),'title':title,'source':(employer+' · ' if employer else '')+'Materials Science Jobs','date':str(date)[:10],'deadline':valid,'url':u,'topics':topic_tags(txt),'note':'공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.','kind':'feed','priority':'공식 공고 확인','first_seen':stamp(),'attribution':'https://materialssciencejobs.co.uk/'})
     return out
 
+# News tags are separate from paper topics; multilingual, multi-label filters.
+NEWS_TOPICS={
+ 'melting':'용융·저탄소·재활용', 'advanced':'첨단유리·반도체·디스플레이',
+ 'ai':'소재 AI·자동화', 'science':'기초과학·용융 메커니즘',
+ 'industry':'산업·기업·시장', 'academic':'학회·연구기관', 'other':'기타 유리·소재',
+}
+NEWS_PATTERNS={
+ 'melting':r'용융|파유리|폐유리|재활용|탄소중립|저탄소|탈탄소|전기로|용해로|수소연료|에너지 효율|furnace|cullet|melting|recycl|decarbon|low.carbon|hydrogen|energy.efficien|emission|electrification',
+ 'advanced':r'유리기판|유리 기판|글라스기판|글라스 기판|인터포저|패키징|반도체|디스플레이|초박형|특수유리|저열팽창|광학유리|glass substrate|glass core|interposer|packaging|semiconductor|display|specialt[yies]+ glass|ultra.thin|low.expansion|optical glass|through.glass.via|\bTGV\b',
+ 'ai':r'인공지능|기계학습|머신러닝|소재정보학|인포매틱스|자율실험|자동화|스마트공장|공정 최적화|공정최적화|물성예측|영상분석|machine learning|materials informatics|artificial intelligence|\bAI\b|autonom|automation|digital twin|process optimi|computer vision|property prediction',
+ 'science':r'반응속도|열역학|열전달|물질전달|발포|청징|기포|점도|반응 메커니즘|실리카|실시간 관찰|kinetic|thermodynam|heat transfer|mass transfer|foaming|fining|bubble|viscosity|silica dissolution|in.situ|batch.to.melt',
+ 'industry':r'산업|기업|시장|공장|설비|양산|투자|생산|수주|공급|인수|협력|industry|industrial|market|manufactur|plant|factory|invest|production|acqui|capacity|partner|contract',
+ 'academic':r'학회|학술|연구원|연구기관|연구팀|연구성과|공동연구|기술개발|대학|심포지엄|워크숍|research|universit|laborator|conference|symposium|workshop|fellowship|\bACerS\b|\bICG\b',
+}
+RELEVANT_NEWS=r'유리|글라스|세라믹|무기소재|소재정보학|머티리얼즈 인포매틱스|\bglass(?:es|making|works|ware)?\b|ceramic|silicate|cullet|materials informatics|KCC글라스|LX글라스|Corning|SCHOTT'
+IRRELEVANT_NEWS=r'유리천장|유리한 조건|유리하다|유리하게|소녀시대|권유리|유리멘탈|주가.*유리|glass ceiling|wine glass review|glass animals|spin glass|glass onion'
+
+def news_tags(text):
+    return [k for k,pattern in NEWS_PATTERNS.items() if re.search(pattern,text,re.I)] or ['other']
+def relevant_news(text):
+    return bool(re.search(RELEVANT_NEWS,text,re.I)) and not re.search(IRRELEVANT_NEWS,text,re.I)
+def news_title_key(title,source):
+    return re.sub(r'[^\w]+','',title.casefold())+'|'+re.sub(r'[^\w]+','',source.casefold())
+def news_id(title,source):
+    return 'news:'+hashlib.sha256(news_title_key(title,source).encode()).hexdigest()[:24]
+def source_type(source,domain):
+    domain=(domain or '').lower()
+    trade=('glassjournal.co.kr','newsglass.co.kr','cerazine.net','glass-international.com','glassworldwide.co.uk','glassonline.com','glassglobal.com','glassonweb.com','glassmagazine.com','ceramics.org')
+    if any(domain==d or domain.endswith('.'+d) for d in trade): return '산업·학술 전문매체'
+    if any(domain==d or domain.endswith('.'+d) for d in ('glass-futures.org','icglass.org','kims.re.kr','kicet.re.kr','corning.com','schott.com','agc.com')): return '기업·기관 공식 소식'
+    return '언론·기타 공개 매체'
 def feed_news(q):
-    p={'q':q['query']+' when:14d','hl':'en-US','gl':'US','ceid':'US:en'}
+    region=q.get('region','global'); kr=region=='kr'
+    p={'q':q['query']+' when:60d','hl':'ko' if kr else 'en-US','gl':'KR' if kr else 'US','ceid':'KR:ko' if kr else 'US:en'}
     root=ET.fromstring(get('https://news.google.com/rss/search?'+urllib.parse.urlencode(p)))
     out=[]
-    for x in root.findall('./channel/item')[:15]:
-        title=clean(x.findtext('title')); u=x.findtext('link',''); source=clean(x.findtext('source','Google News'))
-        try: date=parsedate_to_datetime(x.findtext('pubDate')).date().isoformat()
-        except (TypeError,ValueError): date=''
-        if not title or not url_ok(u) or datepart(date)<TODAY-dt.timedelta(days=30) or datepart(date)>TODAY: continue
-        if not re.search(r'glass|ceramic|silicate|material|acers|ICG',title,re.I): continue
-        out.append({'id':'news:'+hashlib.sha256((title.lower()+'|'+source.lower()).encode()).hexdigest()[:24],'title':title,'source':source,'date':date,'url':u,'topics':topic_tags(title),'note':q['name']+' · 검색 피드 발견 항목. 기사 원문 및 사건일은 미검증.','kind':'discovery','priority':'원문 확인','first_seen':stamp()})
+    for x in root.findall('./channel/item')[:35]:
+        title=clean(x.findtext('title')); u=x.findtext('link',''); sn=x.find('source'); source=clean(x.findtext('source','Google News'))
+        source_url=sn.get('url','') if sn is not None else ''; domain=urllib.parse.urlsplit(source_url).hostname or ''
+        # Google News often appends a publisher suffix; show and deduplicate the article title only.
+        if source and title.endswith(' - '+source): title=title[:-len(' - '+source)].strip()
+        try: date=parsedate_to_datetime(x.findtext('pubDate')).astimezone(dt.timezone(dt.timedelta(hours=9)) if kr else UTC).date().isoformat()
+        except (TypeError,ValueError,AttributeError): continue
+        if not title or not url_ok(u) or not (TODAY-dt.timedelta(days=CFG.get('news_lookback_days',60))<=datepart(date)<=TODAY+dt.timedelta(days=1)): continue
+        if not relevant_news(title): continue
+        if kr and not re.search(r'[가-힣]',title): continue
+        if not kr and re.search(r'[가-힣]',title): continue
+        # Prefer one region per article; exclude LinkedIn from media searches.
+        if domain=='linkedin.com' or domain.endswith('.linkedin.com'): continue
+        out.append({'id':news_id(title,source),'title':title,'source':source,'source_url':source_url if url_ok(source_url) else '', 'source_type':source_type(source,domain),'region':region,'date':date,'url':u,'topics':topic_tags(title),'news_topics':news_tags(title),'note':q['name']+' · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.','kind':'discovery','priority':'원문 확인','first_seen':stamp()})
     return out
+
+def linkedin_discovery(q):
+    # Best-effort public search RSS, never fetch LinkedIn pages or login.
+    p={'q':q['query'],'format':'rss','count':30}
+    root=ET.fromstring(get('https://www.bing.com/search?'+urllib.parse.urlencode(p)))
+    out=[]
+    for x in root.findall('./channel/item')[:30]:
+        title=clean(x.findtext('title')); u=x.findtext('link','')
+        if not title or not url_ok(u): continue
+        parts=urllib.parse.urlsplit(u); host=parts.hostname or ''
+        if not (host=='linkedin.com' or host.endswith('.linkedin.com')) or not parts.path.startswith(('/posts/','/pulse/','/feed/update/')): continue
+        if not relevant_news(title+' '+clean(x.findtext('description'))[:600]): continue
+        u=urllib.parse.urlunsplit(('https','www.linkedin.com',parts.path.rstrip('/'),'',''))
+        out.append({'id':'linkedin:'+hashlib.sha256(u.encode()).hexdigest()[:24],'title':title,'source':'LinkedIn · 공개 웹 검색','source_type':'공개 게시물 검색 후보','region':'linkedin','date':'','url':u,'topics':topic_tags(title),'news_topics':news_tags(title+' '+clean(x.findtext('description'))[:600]),'note':q['name']+' · 공개 검색에서 발견된 게시물. 실제 게시일·게시물 접근 가능 여부 미확인. LinkedIn 개인 피드 수집 아님.','kind':'discovery','priority':'원문 확인','first_seen':stamp()})
+    return out
+
+def normalize_news(items):
+    normalized=[]
+    for x in items:
+        v=dict(x); v.setdefault('region','global'); v.setdefault('source_type','언론·기타 공개 매체'); v.setdefault('news_topics',news_tags(v.get('title','')))
+        if v['region']!='linkedin':
+            title=v.get('title',''); source=v.get('source','')
+            if source and title.endswith(' - '+source): title=title[:-len(' - '+source)].strip()
+            v['title']=title; v.setdefault('id',news_id(title,source))
+        normalized.append(v)
+    return normalized
+
+def merge_news(old,new):
+    # Keep existing metadata and first seen; union topic tags across search queries.
+    result={}
+    for v in normalize_news(old)+normalize_news(new):
+        k=v['id'] if v['region']=='linkedin' else news_id(v.get('title',''),v.get('source','')); prior=result.get(k)
+        if prior:
+            v={**prior,**v,'id':prior['id'],'first_seen':prior.get('first_seen') or v.get('first_seen'),'news_topics':list(dict.fromkeys(prior.get('news_topics',[])+v.get('news_topics',[])))}
+        result[k]=v
+    limit=CFG.get('max_news_per_region',150); rows=[]
+    for region in ('kr','global','linkedin'):
+        items=[v for v in result.values() if v['region']==region]
+        if region=='linkedin':
+            items=[v for v in items if datepart(v.get('first_seen',''))>=TODAY-dt.timedelta(days=CFG.get('linkedin_max_age_days',30))]
+        # Retain historical media results (bounded by cap); latest first.
+        rows+=sorted(items,key=lambda v:v.get('date') or v.get('first_seen','')[:10],reverse=True)[:limit]
+    return rows
+
+def refresh_news(d):
+    work=[(q,feed_news) for q in CFG['news_queries']]+[(q,linkedin_discovery) for q in CFG.get('linkedin_queries',[])]
+    def run(pair):
+        q,fn=pair; linkedin=fn is linkedin_discovery; label='LinkedIn 공개 검색' if linkedin else ('국내 뉴스' if q.get('region')=='kr' else '해외 뉴스')
+        try:
+            rows=fn(q)
+            detail=('공개 웹 검색 후보; 게시일 미확인. 0건은 검색 미노출 가능' if linkedin else '검색 RSS 후보; 원문 미검증')
+            return rows,{'name':label+' · '+q['name'],'state':'ok','count':len(rows),'detail':detail}
+        except Exception as e:
+            return [],{'name':label+' · '+q['name'],'state':'error','count':0,'detail':type(e).__name__+' · 기존 결과 유지'}
+    fresh=[]
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for rows,status in pool.map(run,work): fresh.extend(rows); d['status'].append(status)
+    d['news']=merge_news(d.get('news',[]),fresh)
 
 # Domestic opportunities: official board + public discovery feed, not verified vacancies.
 KIMS_BOARD='https://www.kims.re.kr/v17/bbx/board.php?bx_table=03_05'
@@ -198,10 +296,7 @@ def refresh():
         d['status'].append({'name':'Materials Science Jobs','state':'ok','count':len(fresh),'detail':'피드 최신 50건 중 관련 후보; 전체 채용시장 아님'})
     except Exception as e:
         d['jobs']=merge(d['jobs'],[]); d['status'].append({'name':'Materials Science Jobs','state':'error','count':0,'detail':type(e).__name__+' · 이전 결과 유지, 최신성 미확인'})
-    for q in CFG['news_queries']:
-        try:
-            items=feed_news(q); d['news']=merge(d['news'],items,CFG['max_news']); d['status'].append({'name':'뉴스 탐색 · '+q['name'],'state':'ok','count':len(items),'detail':'검색 RSS; 원문 미검증'})
-        except Exception as e: d['status'].append({'name':'뉴스 탐색 · '+q['name'],'state':'error','count':0,'detail':type(e).__name__+' · 이전 결과 유지'})
+    refresh_news(d)
     domestic_refresh(d)
     CACHE.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
     print(json.dumps(d['status'],ensure_ascii=False,indent=2))
@@ -209,8 +304,9 @@ def refresh():
 def build(dest):
     d=json.loads(CACHE.read_text()) if CACHE.exists() else SEED
     d['domestic_jobs']=merge(SEED.get('domestic_jobs',[]),d.get('domestic_jobs',[]))
+    d['news']=merge_news(d.get('news',[]),[])
     # Embed JSON for file:// preview and static hosting (escape markup).
-    payload=json.dumps({'data':d,'topics':CFG['topics']},ensure_ascii=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
+    payload=json.dumps({'data':d,'topics':CFG['topics'],'newsTopics':NEWS_TOPICS},ensure_ascii=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
     template=(ROOT/'site/template.html').read_text(encoding='utf8')
     dest.mkdir(parents=True,exist_ok=True)
     (dest/'index.html').write_text(template.replace('__HUB_DATA__',payload),encoding='utf8')

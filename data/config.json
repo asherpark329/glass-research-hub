@@ -1,14 +1,166 @@
 {
   "topics": [
-    {"id":"melting","name":"용융·저탄소","queries":["glass batch melting cullet pelletization","glass batch to melt conversion decarbonization"],"terms":["melting","melt conversion","melt-to-glass","cullet","pellet","briquette","batch","decarbon","low carbon","low-carbon"]},
-    {"id":"foaming","name":"발포·청징","queries":["glass batch foaming fining gas evolution silica dissolution","glass melt bubble in situ high temperature imaging"],"terms":["foam","fining","bubble","gas evolution","silica dissolution","in situ","in-situ"]},
-    {"id":"kinetics","name":"반응속도·열역학","queries":["silicate glass batch reaction kinetics carbonate thermodynamics","glass batch conversion isoconversional activation energy"],"terms":["kinetic","thermodynamic","carbonate","activation energy","reaction pathway","isoconversional","phase equilibrium"]},
-    {"id":"transport","name":"열·물질전달","queries":["glass melting heat transfer mass transport porous batch viscosity","glass melt bubble diffusion heat transfer modeling"],"terms":["heat transfer","mass transfer","transport","diffusion","viscosity","thermal conductivity","heat conduction","permeability"]},
-    {"id":"ai","name":"AI·소재정보학","queries":["glass materials informatics machine learning property prediction","glass melting gaussian process Bayesian optimization active learning","glass materials autonomous experimentation computer vision"],"terms":["machine learning","neural network","informatics","gaussian process","bayesian","active learning","deep learning","autonomous","computer vision","data-driven","data driven"]}
+    {
+      "id": "melting",
+      "name": "용융·저탄소",
+      "queries": [
+        "glass batch melting cullet pelletization",
+        "glass batch to melt conversion decarbonization"
+      ],
+      "terms": [
+        "melting",
+        "melt conversion",
+        "melt-to-glass",
+        "cullet",
+        "pellet",
+        "briquette",
+        "batch",
+        "decarbon",
+        "low carbon",
+        "low-carbon"
+      ]
+    },
+    {
+      "id": "foaming",
+      "name": "발포·청징",
+      "queries": [
+        "glass batch foaming fining gas evolution silica dissolution",
+        "glass melt bubble in situ high temperature imaging"
+      ],
+      "terms": [
+        "foam",
+        "fining",
+        "bubble",
+        "gas evolution",
+        "silica dissolution",
+        "in situ",
+        "in-situ"
+      ]
+    },
+    {
+      "id": "kinetics",
+      "name": "반응속도·열역학",
+      "queries": [
+        "silicate glass batch reaction kinetics carbonate thermodynamics",
+        "glass batch conversion isoconversional activation energy"
+      ],
+      "terms": [
+        "kinetic",
+        "thermodynamic",
+        "carbonate",
+        "activation energy",
+        "reaction pathway",
+        "isoconversional",
+        "phase equilibrium"
+      ]
+    },
+    {
+      "id": "transport",
+      "name": "열·물질전달",
+      "queries": [
+        "glass melting heat transfer mass transport porous batch viscosity",
+        "glass melt bubble diffusion heat transfer modeling"
+      ],
+      "terms": [
+        "heat transfer",
+        "mass transfer",
+        "transport",
+        "diffusion",
+        "viscosity",
+        "thermal conductivity",
+        "heat conduction",
+        "permeability"
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI·소재정보학",
+      "queries": [
+        "glass materials informatics machine learning property prediction",
+        "glass melting gaussian process Bayesian optimization active learning",
+        "glass materials autonomous experimentation computer vision"
+      ],
+      "terms": [
+        "machine learning",
+        "neural network",
+        "informatics",
+        "gaussian process",
+        "bayesian",
+        "active learning",
+        "deep learning",
+        "autonomous",
+        "computer vision",
+        "data-driven",
+        "data driven"
+      ]
+    }
   ],
-  "news_queries":[{"name":"유리 산업","query":"glass manufacturing melting decarbonization cullet OR furnace"},{"name":"소재 AI","query":"glass ceramics materials informatics machine learning research"},{"name":"학회·연구자","query":"glass science ceramics conference fellowship symposium ICG OR ACerS"}],
-  "jobs_feed":"https://materialssciencejobs.co.uk/jobs.json",
-  "lookback_days":90,
-  "max_papers":180,
-  "max_news":100
+  "news_queries": [
+    {
+      "name": "국내 유리 전문지",
+      "region": "kr",
+      "query": "(site:glassjournal.co.kr OR site:newsglass.co.kr OR site:cerazine.net) (유리 OR 글라스 OR 세라믹)"
+    },
+    {
+      "name": "국내 저탄소·용융",
+      "region": "kr",
+      "query": "(유리 OR 판유리 OR 병유리 OR 파유리) (탄소중립 OR 용융 OR 전기로 OR 재활용 OR 에너지 OR 제조공정)"
+    },
+    {
+      "name": "국내 첨단유리·산업",
+      "region": "kr",
+      "query": "(유리기판 OR 글라스기판 OR 유리 인터포저 OR 특수유리 OR 초박형유리 OR KCC글라스 OR LX글라스 OR 코닝) (개발 OR 투자 OR 생산 OR 연구 OR 기술)"
+    },
+    {
+      "name": "국내 소재 AI·연구",
+      "region": "kr",
+      "query": "(유리 OR 세라믹 OR 무기소재 OR 소재정보학 OR 머티리얼즈 인포매틱스) (인공지능 OR 기계학습 OR 자율실험 OR 공정최적화 OR 연구개발 OR 학술대회)"
+    },
+    {
+      "name": "해외 유리 전문지",
+      "region": "global",
+      "query": "(site:glass-international.com OR site:glassworldwide.co.uk OR site:glassonline.com OR site:glassglobal.com OR site:glassonweb.com OR site:glassmagazine.com) glass"
+    },
+    {
+      "name": "해외 용융·저탄소",
+      "region": "global",
+      "query": "glass (melting OR furnace OR cullet OR decarbonization OR electric melting OR fining OR recycling)"
+    },
+    {
+      "name": "해외 첨단유리·산업",
+      "region": "global",
+      "query": "(glass substrate OR glass interposer OR specialty glass OR ultra thin glass) (research OR manufacturing OR investment OR technology)"
+    },
+    {
+      "name": "해외 소재 AI·연구",
+      "region": "global",
+      "query": "(glass OR ceramics OR materials informatics) (machine learning OR autonomous lab OR process optimization OR glass research OR conference)"
+    },
+    {
+      "name": "해외 연구기관·학회",
+      "region": "global",
+      "query": "(site:ceramics.org OR site:bulletin.ceramics.org OR site:glass-futures.org OR site:icglass.org) (glass OR ceramics)"
+    }
+  ],
+  "jobs_feed": "https://materialssciencejobs.co.uk/jobs.json",
+  "lookback_days": 90,
+  "max_papers": 180,
+  "max_news": 100,
+  "linkedin_queries": [
+    {
+      "name": "유리 용융·탄소중립",
+      "query": "site:linkedin.com/posts (glass melting OR glass furnace OR glass decarbonization OR cullet)"
+    },
+    {
+      "name": "첨단유리·소재 AI",
+      "query": "site:linkedin.com/posts (glass substrate OR specialty glass OR glass research OR materials informatics OR glass machine learning)"
+    },
+    {
+      "name": "국내 유리·소재",
+      "query": "site:linkedin.com/posts (유리기판 OR 유리 용융 OR 유리산업 OR 소재정보학)"
+    }
+  ],
+  "news_lookback_days": 60,
+  "max_news_per_region": 150,
+  "linkedin_max_age_days": 30
 }
