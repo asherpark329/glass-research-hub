@@ -1,0 +1,14 @@
+{
+ "checked_at": null,
+ "seed_date":"2026-12-01",
+ "status":[],
+ "papers":[
+ {"id":"doi:10.1111/jace.71243","title":"Energy Consumption, Reproducibility, and Optimization of Laboratory-Scale Glass Melting","source":"Journal of the American Ceramic Society","date":"2026-09-19","url":"https://doi.org/10.1111/jace.71243","topics":["ai","melting","foaming"],"note":"동일한 NABS 조성의 88회 용융 실험에 다변량 Gaussian process regression을 적용. 에너지와 잔류기포 품질의 절충 및 불확실성을 분석. 다른 조성·로에 직접 일반화할 수 없음.","kind":"curated","priority":"핵심 참고"},
+ {"id":"doi:10.1080/21870764.2021.1907914","title":"Model for batch-to-glass conversion: coupling the heat transfer with conversion kinetics","source":"Journal of Asian Ceramic Societies","date":"2021-04-21","url":"https://doi.org/10.1080/21870764.2021.1907914","topics":["kinetics","transport","melting"],"note":"1차원 열수지와 실리카 용해 기반 반응속도 모델을 결합. 열이력을 고려하는 용융 예측 모델 설계에 참고.","kind":"curated","priority":"핵심 참고"},
+ {"id":"doi:10.1111/jace.17406","title":"Conversion kinetics of container glass batch melting","source":"Journal of the American Ceramic Society","date":"2020","url":"https://doi.org/10.1111/jace.17406","topics":["melting","kinetics","foaming"],"note":"용융 전환의 반응속도론을 다룬 기초 문헌. TG·실시간 관찰과 연결할 분석 지표를 검토할 때 참고.","kind":"curated","priority":"핵심 참고"},
+ {"id":"doi:10.1016/j.ceramint.2023.08.281","title":"GlassNet: A multitask deep neural network for predicting many glass properties","source":"Ceramics International","date":"2023-11-15","url":"https://doi.org/10.1016/j.ceramint.2023.08.281","topics":["ai"],"note":"약 21.8만 개 조성 기반 85종 물성의 다중작업 예측. 고정 조성의 배치 구조·공정 차이는 별도의 데이터가 필요.","kind":"curated","priority":"AI 기초"}
+ ],
+ "jobs":[{"id":"example:corning79066","title":"Senior Development Scientist – Glass Melting Process","source":"Corning · New York, USA","date":"2026-11-24","url":"https://corningjobs.corning.com/job/Corning-Senior-Development-Scientist-Glass-Melting-Process-NY-14831/1443889500/","topics":["melting","transport","kinetics"],"note":"2026-12-01 확인한 경력직 사례. 용융 실험, 공정 재현성, 스케일업 역량 참고용. 현재 공석 및 지원 자격은 공식 페이지에서 재확인.","kind":"example","priority":"직무 참고 사례"}],
+ "news":[],
+ "events":[{"id":"event:acers2027","title":"ACerS Spring Meeting 2027","source":"ACerS · San Francisco, USA","date":"2027-05-23","url":"https://ceramics.org/event/acers-spring-meeting-2027/","topics":["melting","kinetics","transport","ai"],"note":"2027년 5월 23~28일. 초록 마감 2027년 1월 4일(2026-12-01 공식 페이지 기준). 일정 및 마감은 공식 사이트에서 재확인.","deadline":"2027-01-04","kind":"curated","priority":"초록 제출"}]
+}
