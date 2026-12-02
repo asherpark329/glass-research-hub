@@ -4,6 +4,7 @@ import argparse, datetime as dt, hashlib, html, json, re, time, urllib.parse, ur
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from html.parser import HTMLParser
+import funding
 from concurrent.futures import ThreadPoolExecutor
 ROOT=Path(__file__).resolve().parents[1]
 CFG=json.loads((ROOT/'data/config.json').read_text())
@@ -298,6 +299,10 @@ def refresh():
         d['jobs']=merge(d['jobs'],[]); d['status'].append({'name':'Materials Science Jobs','state':'error','count':0,'detail':type(e).__name__+' · 이전 결과 유지, 최신성 미확인'})
     refresh_news(d)
     domestic_refresh(d)
+    try:
+        funding.monitor(d)
+    except Exception as e:
+        d['status'].append({'name':'펀딩 자동 수집','state':'error','count':0,'detail':type(e).__name__+' · 이전 결과 유지'})
     CACHE.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
     print(json.dumps(d['status'],ensure_ascii=False,indent=2))
 
@@ -305,6 +310,7 @@ def build(dest):
     d=json.loads(CACHE.read_text()) if CACHE.exists() else SEED
     d['domestic_jobs']=merge(SEED.get('domestic_jobs',[]),d.get('domestic_jobs',[]))
     d['news']=merge_news(d.get('news',[]),[])
+    funding.for_build(d)
     # Embed JSON for file:// preview and static hosting (escape markup).
     payload=json.dumps({'data':d,'topics':CFG['topics'],'newsTopics':NEWS_TOPICS},ensure_ascii=False).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
     template=(ROOT/'site/template.html').read_text(encoding='utf8')
