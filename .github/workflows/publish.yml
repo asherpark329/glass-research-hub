@@ -1,1 +1,51 @@
+name: Refresh and publish research hub
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['data/cache.json']
+  schedule:
+    # Monday and Thursday, 09:17 Asia/Seoul (00:17 UTC).
+    - cron: '17 0 * * 1,4'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: glass-hub-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/configure-pages@v5
+      - name: Collect public data and build
+        run: python scripts/refresh.py
+      - name: Persist public metadata cache
+        run: |
+          git config user.name "glass-hub[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/cache.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public research metadata [skip ci]"
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
 
