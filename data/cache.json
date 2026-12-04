@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-03T01:54:38+00:00",
+  "checked_at": "2026-12-04T01:55:50+00:00",
   "seed_date": "2026-12-01",
   "status": [
     {
       "name": "Crossref · 용융·저탄소",
       "state": "ok",
-      "count": 18,
+      "count": 19,
       "detail": "관련성 필터 적용"
     },
     {
@@ -35,25 +35,25 @@
     {
       "name": "Materials Science Jobs",
       "state": "ok",
-      "count": 10,
+      "count": 9,
       "detail": "피드 최신 50건 중 관련 후보; 전체 채용시장 아님"
     },
     {
       "name": "국내 뉴스 · 국내 유리 전문지",
       "state": "ok",
-      "count": 23,
+      "count": 26,
       "detail": "검색 RSS 후보; 원문 미검증"
     },
     {
       "name": "국내 뉴스 · 국내 저탄소·용융",
       "state": "ok",
-      "count": 22,
+      "count": 23,
       "detail": "검색 RSS 후보; 원문 미검증"
     },
     {
       "name": "국내 뉴스 · 국내 첨단유리·산업",
       "state": "ok",
-      "count": 27,
+      "count": 26,
       "detail": "검색 RSS 후보; 원문 미검증"
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "해외 뉴스 · 해외 유리 전문지",
       "state": "ok",
-      "count": 18,
+      "count": 21,
       "detail": "검색 RSS 후보; 원문 미검증"
     },
     {
@@ -77,7 +77,7 @@
     {
       "name": "해외 뉴스 · 해외 첨단유리·산업",
       "state": "ok",
-      "count": 25,
+      "count": 31,
       "detail": "검색 RSS 후보; 원문 미검증"
     },
     {
@@ -89,7 +89,7 @@
     {
       "name": "해외 뉴스 · 해외 연구기관·학회",
       "state": "ok",
-      "count": 7,
+      "count": 9,
       "detail": "검색 RSS 후보; 원문 미검증"
     },
     {
@@ -214,6 +214,20 @@
     }
   ],
   "papers": [
+    {
+      "id": "doi:10.1002/ange.4722304",
+      "title": "Melt‐State Ligand Addition Generates a Near‐Infrared‐Emissive Coordination Polymer Glass",
+      "source": "Angewandte Chemie",
+      "date": "2026-12-02",
+      "url": "https://doi.org/10.1002/ange.4722304",
+      "topics": [
+        "melting"
+      ],
+      "note": "Crossref 메타데이터 기반 후보. 논문 원문 및 방법·관련성은 추가 검토 필요.",
+      "kind": "discovery",
+      "priority": "원문 검토 필요",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
     {
       "id": "doi:10.1016/j.rineng.2026.113910",
       "title": "Sintered porous panels from recycled lead-free crystal glass cullet: Pore structure, acoustic transport parameters and governing role of installation geometry",
@@ -745,7 +759,7 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-03T01:54:38+00:00",
+      "first_seen": "2026-12-04T01:55:50+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -753,13 +767,13 @@
       "title": "Research Fellow in Smart Polymer Electrospray Propulsion · Cranfield University · Bedford, Central Bedfordshire",
       "source": "Cranfield University · Materials Science Jobs",
       "date": "2026-11-30",
-      "deadline": "2027-01-02",
+      "deadline": "2027-01-03",
       "url": "https://materialssciencejobs.co.uk/jobs/research-fellow-in-smart-polymer-electrospray-propulsion-cranfield-university-bedford",
       "topics": [],
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-03T01:54:38+00:00",
+      "first_seen": "2026-12-04T01:55:50+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -767,13 +781,13 @@
       "title": "Materials Scientist · ECM Selection",
       "source": "ECM Selection · Materials Science Jobs",
       "date": "2026-11-26",
-      "deadline": "2027-01-02",
+      "deadline": "2027-01-03",
       "url": "https://materialssciencejobs.co.uk/jobs/materials-scientist-ecm-selection",
       "topics": [],
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-03T01:54:38+00:00",
+      "first_seen": "2026-12-04T01:55:50+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -792,31 +806,17 @@
       "priority": "직무 참고 사례"
     },
     {
-      "id": "job:https://materialssciencejobs.co.uk/jobs/materials-scientistengineer-plasma-facing-components-united-kingdom-atomic-energy-authority-abingdon",
-      "title": "Materials Scientist/Engineer - Plasma Facing Components · United Kingdom Atomic Energy Authority · Abingdon, Oxfordshire",
-      "source": "United Kingdom Atomic Energy Authority · Materials Science Jobs",
-      "date": "2026-11-23",
-      "deadline": "2027-01-02",
-      "url": "https://materialssciencejobs.co.uk/jobs/materials-scientistengineer-plasma-facing-components-united-kingdom-atomic-energy-authority-abingdon",
-      "topics": [],
-      "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
-      "kind": "feed",
-      "priority": "공식 공고 확인",
-      "first_seen": "2026-12-03T01:54:38+00:00",
-      "attribution": "https://materialssciencejobs.co.uk/"
-    },
-    {
       "id": "job:https://materialssciencejobs.co.uk/jobs/materials-deformation-simulation-specialist-united-kingdom-atomic-energy-authority-abingdon",
       "title": "Materials Deformation Simulation Specialist · United Kingdom Atomic Energy Authority · Abingdon, Oxfordshire",
       "source": "United Kingdom Atomic Energy Authority · Materials Science Jobs",
       "date": "2026-11-23",
-      "deadline": "2027-01-02",
+      "deadline": "2027-01-03",
       "url": "https://materialssciencejobs.co.uk/jobs/materials-deformation-simulation-specialist-united-kingdom-atomic-energy-authority-abingdon",
       "topics": [],
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-03T01:54:38+00:00",
+      "first_seen": "2026-12-04T01:55:50+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -824,13 +824,13 @@
       "title": "Materials Engineer · JAM Recruitment · Hertfordshire",
       "source": "JAM Recruitment · Materials Science Jobs",
       "date": "2026-11-12",
-      "deadline": "2027-01-02",
+      "deadline": "2027-01-03",
       "url": "https://materialssciencejobs.co.uk/jobs/materials-engineer-jam-recruitment",
       "topics": [],
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-03T01:54:38+00:00",
+      "first_seen": "2026-12-04T01:55:50+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -838,13 +838,13 @@
       "title": "Materials Engineer (Metallurgist) · Ernest Gordon Recruitment · Birmingham, West Midlands",
       "source": "Ernest Gordon Recruitment · Materials Science Jobs",
       "date": "2026-11-09",
-      "deadline": "2027-01-02",
+      "deadline": "2027-01-03",
       "url": "https://materialssciencejobs.co.uk/jobs/materials-engineer-metallurgist-ernest-gordon-recruitment-birmingham",
       "topics": [],
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-03T01:54:38+00:00",
+      "first_seen": "2026-12-04T01:55:50+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -852,13 +852,13 @@
       "title": "Advanced Materials Engineer · Honeywell Aerospace · Yeovil, Somerset",
       "source": "Honeywell Aerospace · Materials Science Jobs",
       "date": "2026-11-03",
-      "deadline": "2027-01-02",
+      "deadline": "2027-01-03",
       "url": "https://materialssciencejobs.co.uk/jobs/advanced-materials-engineer-honeywell-aerospace-yeovil",
       "topics": [],
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-03T01:54:38+00:00",
+      "first_seen": "2026-12-04T01:55:50+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -866,13 +866,13 @@
       "title": "Materials Engineer (Supply Chain) · Safran · Gloucester, Gloucestershire",
       "source": "Safran · Materials Science Jobs",
       "date": "2026-10-29",
-      "deadline": "2027-01-02",
+      "deadline": "2027-01-03",
       "url": "https://materialssciencejobs.co.uk/jobs/materials-engineer-supply-chain-safran-gloucester-1",
       "topics": [],
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-03T01:54:38+00:00",
+      "first_seen": "2026-12-04T01:55:50+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     },
     {
@@ -880,7 +880,7 @@
       "title": "Materials Knowledge Architect · CuspAI · London, Greater London",
       "source": "CuspAI · Materials Science Jobs",
       "date": "2026-10-23",
-      "deadline": "2027-01-02",
+      "deadline": "2027-01-03",
       "url": "https://materialssciencejobs.co.uk/jobs/materials-knowledge-architect-cuspai-cambridge",
       "topics": [
         "foaming"
@@ -888,11 +888,47 @@
       "note": "공개 채용 피드에서 수집한 후보. 회사/기관 공식 공고에서 지원 자격·비자·현재 모집 상태 확인 필요.",
       "kind": "feed",
       "priority": "공식 공고 확인",
-      "first_seen": "2026-12-03T01:54:38+00:00",
+      "first_seen": "2026-12-04T01:55:50+00:00",
       "attribution": "https://materialssciencejobs.co.uk/"
     }
   ],
   "news": [
+    {
+      "id": "news:5ee26a4a57dc20ba6a15e91c",
+      "title": "태양광 모듈 유리 레이저 용접, 재활용 설계 실험",
+      "source": "비건뉴스",
+      "source_url": "https://www.vegannews.co.kr",
+      "source_type": "언론·기타 공개 매체",
+      "region": "kr",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0eWNfdk9zbi1VQXItUGRjWkl6R1V4MUJwQ1NZLUFyZWs2QlFHRkptNXZSRUlUNVNuNGZGRHRWaE1nQXpyWE12NWZrRENvQ1J4TTlycmJ0bUVYMVJNMWNwa0xTS3g3QQ?oc=5",
+      "topics": [],
+      "news_topics": [
+        "melting"
+      ],
+      "note": "국내 저탄소·용융 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
+      "id": "news:4383b8f86b34c47c06284941",
+      "title": "한빛레이저, MLCC 넘어 반도체 유리기판까지··균열 보완 기술 개발",
+      "source": "데이터투자",
+      "source_url": "https://www.datatooza.com",
+      "source_type": "언론·기타 공개 매체",
+      "region": "kr",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14R2FrNjJUVDkydkt3eTRKanZrMThfY0kwTGZ3aWE4em9nb2ZnbFRNQUE1RVhDVGYtNEdvWnB4XzhDWGQyU2tIWEhOV1ppaldYcUlucmFWcVc1UTNEelg2d3VyZmJHc09lVS1qb3hNakxFOFk?oc=5",
+      "topics": [],
+      "news_topics": [
+        "advanced"
+      ],
+      "note": "국내 저탄소·용융 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
     {
       "id": "news:0d91790cdef3e52b5fbf8aca",
       "title": "(사)한국판유리창호협회, 구조용 유리 단체표준 건축에서 유리의 활용 가능성 넓힌다",
@@ -1111,6 +1147,24 @@
       "first_seen": "2026-12-02T06:42:01+00:00"
     },
     {
+      "id": "news:d5554e017b9025e76bd273fe",
+      "title": "LX글라스 ‘한글라스’, ‘한국품질만족도1위’ 건축(코팅유리) 부문 3년 연속 수상",
+      "source": "월간 WINDOOR",
+      "source_url": "https://www.windoor.co.kr",
+      "source_type": "언론·기타 공개 매체",
+      "region": "kr",
+      "date": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wMDBoX3BfbGJkUTd6NDAyQnk3RGFSd2hMV1ZlRldKajhKMU9UTm9VV3VBTF92MERya01Wb2FHQ1IxcUU0SGRvMVQ0Z1NaZDFTR1h1WjYxaG81X0RaZUd2ZWNIQkQtcGRQVGJn?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "국내 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
       "id": "news:18bcd77cc6b9b2f388b2bf65",
       "title": "기가비스·삼성전기 신바람 부네… AI 반도체 유리 기판주 들썩",
       "source": "핀포인트뉴스",
@@ -1137,7 +1191,7 @@
       "source_type": "언론·기타 공개 매체",
       "region": "kr",
       "date": "2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRkpfb21PNElray1senFuMEc1dklWVTJjajlJY1RkWDFuQzNpR29EeHZZZUNUR0dDSDZsbDF5eFZGallqQzdVMkZiNTJOSU45UExadXBrNkljYW1LTWxRaWx1d0RhMnhEY255ay14UTZQSWNLZHJ0a1BkUHhDZzNPMTNjUlkxSUwxcU9FRDdzUi00bW83d3Vfb05wNm81RVlZRzNyaTdHM0N0cmtX0gGsAUFVX3lxTFBGSl9vbU80SWtrLWx6cW4wRzV2SVZVMmNqOUljVGRYMW5DM2lHb0R4dlllQ1RHR0NINmxsMXl4VkZqWWpDN1UyRmI1Mk5JTjlQTFp1cGs2SWNhbUtNbFFpbHV3RGEyeERjbnlrLXhRNlBJY0tkcnRrUGRQeENnM08xM2NSWTFJTDFxT0VEN3NSLTRtbzd3dV9vTnA2bzVFWVlHM3JpN0czQ3Rya1c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcHh1bWZWb2RpQjg3OTlhMDZWallpOHZFZUR2OUxBZGVwTnROdU1ublR5LTJsVUVDMVJVQW1kNTNHSThIekl4dWhyRlJTUkhFZVFfMHRhQTFoc25vVWt6OThONHkycXZjdlN1M2ROUGp5X200bHBqYnNTT3dHdGJGbGp0MXprUmVoZHpCLTdpODE2SG1XMjJpetIBrAFBVV95cUxQRkpfb21PNElray1senFuMEc1dklWVTJjajlJY1RkWDFuQzNpR29EeHZZZUNUR0dDSDZsbDF5eFZGallqQzdVMkZiNTJOSU45UExadXBrNkljYW1LTWxRaWx1d0RhMnhEY255ay14UTZQSWNLZHJ0a1BkUHhDZzNPMTNjUlkxSUwxcU9FRDdzUi00bW83d3Vfb05wNm81RVlZRzNyaTdHM0N0cmtX?oc=5",
       "topics": [],
       "news_topics": [
         "other"
@@ -1146,6 +1200,24 @@
       "kind": "discovery",
       "priority": "원문 확인",
       "first_seen": "2026-12-02T06:42:01+00:00"
+    },
+    {
+      "id": "news:e79583eeb5e94b721d5e224a",
+      "title": "제13회 아시아 세라믹 기술 심포지엄 중국 경덕진서 개최",
+      "source": "Ceramic Korea",
+      "source_url": "https://cerazine.net",
+      "source_type": "산업·학술 전문매체",
+      "region": "kr",
+      "date": "2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9md3ZlYk5qZy1jeXFiZVdPRVNjR2FiRHVXNXJFaWJnWW1NR1I0S3g1MC1acDlvSHdYeThEVVdMRTlGcE5qR0RfSVZsRkRQQV82anp6MlJzX1otZ2Rsa2Q5cA?oc=5",
+      "topics": [],
+      "news_topics": [
+        "academic"
+      ],
+      "note": "국내 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
     },
     {
       "id": "news:55e432bd827cd523bc114b51",
@@ -1398,7 +1470,7 @@
       "news_topics": [
         "other"
       ],
-      "note": "국내 저탄소·용융 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "note": "국내 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
       "kind": "discovery",
       "priority": "원문 확인",
       "first_seen": "2026-12-02T06:42:01+00:00"
@@ -1531,6 +1603,24 @@
       "first_seen": "2026-12-02T06:42:01+00:00"
     },
     {
+      "id": "news:ec8c9d68691933c43f4f11b5",
+      "title": "유리섬유 시장 규모, 점유율, 동향 | 성장 보고서 [2034]",
+      "source": "Fortune Business Insights",
+      "source_url": "https://www.fortunebusinessinsights.com",
+      "source_type": "언론·기타 공개 매체",
+      "region": "kr",
+      "date": "2026-11-16",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByN05CTGtPa0tWQ3Y0ZjR3cWpfTTRCVFRGOVVHQU1yNGt4c0ZyamlnMG9qLVVLVmdpRG5NQzFpNmllNnc2MS1WLVg1ZmI1LUF0NFJncUJULTZJRFVpd3ZQMnp4TmQyN0EtTEVfeXRwMll2T0RPd0E?oc=5",
+      "topics": [],
+      "news_topics": [
+        "industry"
+      ],
+      "note": "국내 저탄소·용융 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
       "id": "news:2397433eae956fbb4210f11d",
       "title": "유리 용탕에 전류 흘려 가열…전기 용융로 원리",
       "source": "비건뉴스",
@@ -1567,6 +1657,42 @@
       "first_seen": "2026-12-02T06:42:01+00:00"
     },
     {
+      "id": "news:d838cee3ee534475a5f63676",
+      "title": "도레이첨단소재, 미래 성장동력 적층세라믹콘덴서 필름 13∙14호기 준공",
+      "source": "Ceramic Korea",
+      "source_url": "http://cerazine.net",
+      "source_type": "산업·학술 전문매체",
+      "region": "kr",
+      "date": "2026-11-12",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQRmJWSWx6VzBYcFZqU2M4VTNURHVWclVMYnRRNnB0dGp1NWdoTXpqemxEUU8tZEpJV3J3dUd2NDJhN0hBT244dW9UVWwwVE9fcEFDZlRVRXJiSFpYQzk0?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "국내 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
+      "id": "news:cdf86ba156771aaf5eb90123",
+      "title": "LX글라스, 고투과 수퍼더블로이유리 ‘UNT182’",
+      "source": "나무신문",
+      "source_url": "https://www.imwood.co.kr",
+      "source_type": "언론·기타 공개 매체",
+      "region": "kr",
+      "date": "2026-11-10",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vQVcxMDJ0WmNkM05KbWwwYjRaY1l4NXBRNzdMQUVBMFlVSDlpYVVBRjUzc0JMZ3gzcEpCSEdKcUdlSFg4SF92ODhwaEM5ZUdpZXU2VGR6d3BpV1BOQzdlNHNYUlZwSFU0YXc?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "국내 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
       "id": "news:4053e6fabdcbc96a0e0442dc",
       "title": "닛토보, AI 반도체용 NE·NER·T글래스 생산능력 확대에서 나아가 6G·CPO용 차세대 유리섬유 개발도",
       "source": "KIPOST",
@@ -1587,6 +1713,24 @@
       "first_seen": "2026-12-02T06:42:01+00:00"
     },
     {
+      "id": "news:8d465e12fd39388ca3ed247e",
+      "title": "한국세라믹기술원, 저탄소 혼합시멘트 실증 나선다",
+      "source": "Ceramic Korea",
+      "source_url": "https://cerazine.net",
+      "source_type": "산업·학술 전문매체",
+      "region": "kr",
+      "date": "2026-11-09",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5UNVlkb0RNOEFkZkV4N0s2UWFoNjZIVkJ1c3dPZ2RDbml6aDNMZXRrRXk2UjJNa3hwLTc0M01fZkJFbjI5VXgycmNpVHR2T09YUUxUTG55WQ?oc=5",
+      "topics": [],
+      "news_topics": [
+        "melting"
+      ],
+      "note": "국내 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
       "id": "news:5255e344b83f24724514164a",
       "title": "첨단랩, 글로벌 기업과 1000억원 규모 세라믹 공급 추진",
       "source": "Ceramic Korea",
@@ -1594,7 +1738,7 @@
       "source_type": "산업·학술 전문매체",
       "region": "kr",
       "date": "2026-11-04",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4YVZWd2x2U19VSHVzMzEyWkhKcFJDeUtIVEpOTkM0Rll0WjltNkNvQkhoQ2JqWG1XMk13Q0F5d1BaOFdvZG9pUkVqX19NU2d3dDVoeDF0dw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIa2ZYV1l4N09Ha0FQdmRoTlNGQ0lLQzRHOUdLNE5EREhVYXowOWJKUE5aTEtzLW41Ujc5bW9WZDJ6SkF1UHY2Y29Sbnc1ZXhEcHAtQjh4T2hXWWVXLWotODlORDdyUndSa1E?oc=5",
       "topics": [],
       "news_topics": [
         "industry"
@@ -2430,6 +2574,222 @@
       "first_seen": "2026-12-03T01:54:38+00:00"
     },
     {
+      "id": "news:b95ed16ab8d7025b99ae50a2",
+      "title": "Glass Bonding Adhesives Market To 2035: Automotive and Electronics Demand Drive Growth - News and Statistics",
+      "source": "IndexBox",
+      "source_url": "https://www.indexbox.io",
+      "source_type": "언론·기타 공개 매체",
+      "region": "global",
+      "date": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdjA0Yi0yNUdqazZnNjMtTVBCR0liUm10Rmo5RGRCLW1yME13LWFrbG5pcUhPcy1tNTRKVWdpWTRWNEtGWHJPRTRoSVg3Vk92VFo2RV92Z0RmdFNxUWJGclIzV3pvZjU5Wk16eDlUUFZncUtBZEhnUmdXbjRkV21zbmZRek9iSC00U0V0eEJ3YVdZaU4wNXdfT0JTRUtCcHdKLXdvcWp3dHhXbXIxRnIzY2hpYXAwTGZ3SHo0OXpWVmtJVERhQTJhTg?oc=5",
+      "topics": [],
+      "news_topics": [
+        "industry"
+      ],
+      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
+      "id": "news:c1e0c7a120f95d50e653304b",
+      "title": "- The American Ceramic Society",
+      "source": "The American Ceramic Society",
+      "source_url": "https://ceramics.org",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Kd0hqSFBzdDlmS01sLWxoWXZfUXVsMnp1Nm15RkVkb3lWcEdsWHdtbFZPRC1GVkszWHdYTGVrZ1dCVkMycFE?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 연구기관·학회 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:42:01+00:00"
+    },
+    {
+      "id": "news:1713cfd7a30c3a7db9bc1733",
+      "title": "International Glass News",
+      "source": "Glassglobal",
+      "source_url": "https://www.glassglobal.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1hcmFhVW1ZR0tvb2lZMFZ1S3hrOFQ5Qi1BSjFDMG12U3I5RUtmeGQ1VkNYTkVGWFBXeVRDRFVzYVNIWEhka24zXw?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-03T01:54:38+00:00"
+    },
+    {
+      "id": "news:238b6bfbbbfdd24aa5fbbd43",
+      "title": "Glass Supper London 2026",
+      "source": "glassonweb.com",
+      "source_url": "https://www.glassonweb.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uNU8wWk1WaHFxanlHT2VjZ2lpdmtINXRfQlh0Q19TZF85dVBTQm52NEdTdW5OUlZRRnZ5eDhXT3RWbkRCRHNJeWNKV2trZFY2c0lmZTV5M2pOVmdwbW92UlcyZFlZVHlt?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
+      "id": "news:6844c9a415a2c166b17e702f",
+      "title": "New Zealand turns nearly 75% of recycled glass into new bottles",
+      "source": "Glass International",
+      "source_url": "https://www.glass-international.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGlBeEhfRHhVRThqa1BIU2V2SV9JTVhWeE05RmVYaXh2RHNSSEhoY1VuUjN6U0hTRUxBUGhrODI2Um5KazVHeHpWRTVJc3lXQlVnV2FGRV9VOFFhWGIxVXo1Yl9zSkRoZ0syTDN1M0xtSnh5M2RTM19EYmlPdmVhRk1UWlozNjF1S2R0Ul9YNXhBa1pIS3BPUkt0NklJQ2UzM3hadTFn?oc=5",
+      "topics": [],
+      "news_topics": [
+        "melting"
+      ],
+      "note": "해외 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
+      "id": "news:fa6a74c6f4f19c591ddf4d41",
+      "title": "Madina Glass Processing",
+      "source": "glassonweb.com",
+      "source_url": "https://www.glassonweb.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5relREeDBqT3lWTFR6VG14TVpZWWdjQzZlUUl4TU1oY0pxc0d3VXJqT3dJWDZFVU1kM0Vzd2EyRzU4NHRORXFGSGdLQU5nS3dSMDlBS0xUVWxMb1pFbW9EX3FMLV9aS296cEcxcQ?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
+      "id": "news:15777d56cd107fbc0de3bc7c",
+      "title": "A Practical Path to Industrial Glass Cutting | LiTROS",
+      "source": "glassonweb.com",
+      "source_url": "https://www.glassonweb.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbGg2c2p1Skh6RkY5QWZFZWhOUnEybWgzeDl4RlpkQTFFUWxzdFBXekFOZEY1M0c0TlFhV2hYNUp1SGlBS1l2QVVKdXVLQmF2NG03YXpqTktlU1dkYnJiVGxDTFBDVldEYUJVaTk1ZGY2S2FjUDZ5dkZwbll0SFh2S2RYalI?oc=5",
+      "topics": [],
+      "news_topics": [
+        "industry"
+      ],
+      "note": "해외 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
+      "id": "news:216c5d61d8c8340f619687ac",
+      "title": "Al-Awadhi Trading Company Limited (Yemen Glass)",
+      "source": "glassonweb.com",
+      "source_url": "https://www.glassonweb.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUmtLUTZfX3VtcHpJZEwyNVQ5RVlGZTB6MmdZd3Jhc1JUb2p0aFAtV3l3aDRGNjdKSTM3NERMblFwa3lkUnNLR2pZUXNIaWdSLWtsT1AyMGxrWmVtYlFsMW5SbUFQa0RVcDJHYnFpN0paYjA1OVhtdTBCY3p1S3ZFM0c1dFB0Qkk4M3c?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
+      "id": "news:d9b7e0f6e022043f72ee4ce7",
+      "title": "AGC Expands Glass-to-Glass Recycling Beyond Windows",
+      "source": "USGlass Magazine",
+      "source_url": "https://www.usglassmag.com",
+      "source_type": "언론·기타 공개 매체",
+      "region": "global",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdFFJTm9zUE9YTnp4OXNYdnBlLVFmZXUxN2E2bTdtdmhVY242Vld4d05HTjU3R3luWTRJZGVFS3BRQzJXSzBlUWZLM21rdEZQZ0w2MmpXSWpiRWF2emxnUjdEcncwUk1OQlZnTGJIUUdUcU1xSFFBUmp5WkhCT1BISllGMDJ2dw?oc=5",
+      "topics": [],
+      "news_topics": [
+        "melting"
+      ],
+      "note": "해외 용융·저탄소 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
+      "id": "news:0add431256df00b624439ab8",
+      "title": "Glass Baby Bottles Market To 2035: Safety-First Premium Demand Supports Forward Growth - News and Statistics",
+      "source": "IndexBox",
+      "source_url": "https://www.indexbox.io",
+      "source_type": "언론·기타 공개 매체",
+      "region": "global",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS2hoaHBlc1NuajFOQ3BKenRnN2I2MkdnZWd2RjFUQ3UtZUFjcDFmZF9La0lDSk4tWlJncVE4TlNCTUNuN2ZRWEJGcjlSYkpidk1jRWFUNTVsanZLUEdHSktjMWlhZFdtYldDWTVsU3dONUhnTF9OaExPa0t1NDl6c0IyRzVJZHpnQkxmVVg1SUVpbENfMVN2ZHVrZkdaNEhzUkhQbHlOd19lakdZQ0NB?oc=5",
+      "topics": [],
+      "news_topics": [
+        "industry"
+      ],
+      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
+      "id": "news:c316211a2c187af61cfb3020",
+      "title": "Airtight Glass Food Storage Containers Market Forecast to 2035, Driven by Meal-Prep and Plastic-to-Glass Trade-Up",
+      "source": "IndexBox",
+      "source_url": "https://www.indexbox.io",
+      "source_type": "언론·기타 공개 매체",
+      "region": "global",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaGRNRnNqTVBrMFhET2hHR1pzMDVDQ3Bjci1VU1V0NUVaREdaMmxQanp3TWlNcDVKX0VKdWQzRTlhYjJnMUJGalFOOGtGR0g2TDlscHFaVWhsUEp1UFo3UVpTdGZxQ3MyaWFIT0hHWDRrTF82TzZtcDNQMUFDY0xyckltYXlVY0d5R2E1TC1YMFp5N2RzQndrUVFDeFdvdVFodm84ZFA4eHNCNWV3THkxZmljc1JLUVhERTg2cG95OGpPZHdkQzlua3k0bmlBTl8xclFaZHRERGpLUQ?oc=5",
+      "topics": [],
+      "news_topics": [
+        "industry"
+      ],
+      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
+      "id": "news:583ff93f1a317ed2c8171d99",
+      "title": "The purpose of the Ceramic Disc Golf contest is to promote spirited and collegial competition among s",
+      "source": "The American Ceramic Society",
+      "source_url": "https://ceramics.org",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85VzFRNjBpaGVScjFyMUV6OHg4RVFpYnlqWHRYMkZydk5IQlM0aWZ3RzE5SlN3OEJ6ekNmY3N5b3M2RXNRZklka0ZZdHpNSjZMUTFXVzk0cTVFQVZTellzRTVPc1J0QVg4N2NFdkVna2NHODQ3RXc?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 연구기관·학회 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
       "id": "news:95790d7a93bc269a0d027449",
       "title": "Cedar Rapids, Iowa, to end curbside glass recycling, citing worker injuries and excessive fuel use",
       "source": "The Cool Down",
@@ -2448,6 +2808,42 @@
       "first_seen": "2026-12-03T01:54:38+00:00"
     },
     {
+      "id": "news:09b1509108716b32a0479482",
+      "title": "Quantum Dot Glass Improves Greenhouse Crop and Water Efficiency",
+      "source": "Environment+Energy Leader",
+      "source_url": "https://www.environmentenergyleader.com",
+      "source_type": "언론·기타 공개 매체",
+      "region": "global",
+      "date": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZlBPdklwX1A0X3pzVVEzQV83TlZVelZ2SVJGSlljSThORmlLaUctMVZKa1JqVUphVmhWMTYwaEVUdHdjWFhRNjVma2pvX3Jzcmh3b21ucnFDYmFXVjVBZ3dZdWFnUDkwWXpEbzJhWC1Yd0U4UG1HNUNZaVFVSnhGWEhHR3lSTGsxcXBLVnlVaU1sTVM5VTFwN3RnVTZ5dXdkakJDdzRET0g1aUNWVzhQeGthZVV0WkhLNlE?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
+      "id": "news:6c42849ab4cc4b4ea66648fc",
+      "title": "SICIS turns pools into architectural signature using mosaic, glass and light",
+      "source": "Designboom",
+      "source_url": "https://www.designboom.com",
+      "source_type": "언론·기타 공개 매체",
+      "region": "global",
+      "date": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9meThzMy1BbGRfSVktYjBsbllzbmRheUxGM0tWNFBTRUszMXJvRjJ1SDE1S1pWM0YxRFJ6OVRVVk96cm1EWTB0RjB2Q0NRUHFJNHpOLVBvNjNMVXc5YW85U2xlX3hrNEtCekNoMDdVRE1OaWVtRTZ1UnliRjhTaEU?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
       "id": "news:52d676614ae4993189d9ae3e",
       "title": "Building Regulations: what does the government's announcement mean for glass and glazing?",
       "source": "glassonweb.com",
@@ -2456,42 +2852,6 @@
       "region": "global",
       "date": "2026-12-01",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTUVZX29EVTlHT1gwMVJCd2lUVE0zV0V6U2F3UnRKVGNkN3laTlphWVBDT2xJdkI2MWRCV3VvV1hKcFM2UThiV3FISVBya1FMN1pWb2dsbERRMkl3aEZwOHlQR1pScGJoLXV4bVc4b0Q0RE1fcjBRY21YekhQOXluV3JkUXMyc3dBU1BMa0xDbUROdGhuZlZGYXYxYXJGSXA2SDlYS3dYcndxSXBpLVNJ?oc=5",
-      "topics": [],
-      "news_topics": [
-        "other"
-      ],
-      "note": "해외 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
-      "kind": "discovery",
-      "priority": "원문 확인",
-      "first_seen": "2026-12-02T06:42:01+00:00"
-    },
-    {
-      "id": "news:df3cfe8199b5bdad290fb3f8",
-      "title": "glasstec 2026 in review: business, networking and fresh impetus for the glass sector",
-      "source": "glassonweb.com",
-      "source_url": "https://www.glassonweb.com",
-      "source_type": "산업·학술 전문매체",
-      "region": "global",
-      "date": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVmRmZHJGZWJRYm9nVnFvNF9jcl9uUU1yVEFWR0QzMEpnNFROVGdtaWVGN2ZqSzd5OUJGbE9fVk10RVZHbHRGNEpDc01aOHZNOFNoZDVUblNPcGhzdGRhZ0tURG9nQ29RN2pqaUJrV0ROMUtHZUFlT0VoMzRjUHptSUdHVk5DWmV0YUNYQU5NcG1qbWU0bDMwblIzQXBnel96YmNvUVZB?oc=5",
-      "topics": [],
-      "news_topics": [
-        "other"
-      ],
-      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
-      "kind": "discovery",
-      "priority": "원문 확인",
-      "first_seen": "2026-12-02T06:42:01+00:00"
-    },
-    {
-      "id": "news:7e3f5d9adbc04c35cba129a4",
-      "title": "Şişecam Showcased Its Advanced Solar Glass Solutions at RE+ Fair",
-      "source": "glassonweb.com",
-      "source_url": "https://www.glassonweb.com",
-      "source_type": "산업·학술 전문매체",
-      "region": "global",
-      "date": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa1laU0NyNmlwWE9aREFRSWZheDFIMnZmTjRsSkZLUENyQTFOTTZSbTllVTVtYk16VGNHeHZPaWtBRkZVX0JLQWVZakRVMk9HR05HY3ZpSE1ySW9OZElIYklLZ2ZBTGQzT2t6RlpoNnQyRXMzVWtaZUpLYnNySzRrQnNkU2VPWXI5QVh2dnBHbEdlcXdWZ0c0?oc=5",
       "topics": [],
       "news_topics": [
         "other"
@@ -2569,6 +2929,60 @@
         "other"
       ],
       "note": "해외 용융·저탄소 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:42:01+00:00"
+    },
+    {
+      "id": "news:8a587782c08e0c95f717f619",
+      "title": "AGC and Two Other Companies Establish Closed-Loop Recycling of Film-Coated Interior Glass into Flat Glass, Leveraging Refinverse’s Existing Interior Material Collection Routes",
+      "source": "Circular Economy Hub",
+      "source_url": "https://cehub.jp",
+      "source_type": "언론·기타 공개 매체",
+      "region": "global",
+      "date": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOWTRGWDRCTDNvRl91V3FQRUZVOUdfR2ZVY1VOX0Z4U2xlNDI3S1FGd3NKU3BwdWlabUZrT2J0bGpEcnFwWEs0b0hXRVJhU0NGTEhRYjJCQzU2alRfU3JhcV8zLS1lZ1ZQcjJKbUpVaDh0Um9Yanh2QTZqbE4ySUI0ZUVuX3hlbDlFNmVUekgwWmI5Wi11U016ejA0NTBkWTZrUE9qRVk4UTZlX1hqZUxQNUhZdVA4ajFiT1BZdVhlSERGbk5XdEtXajhabkU3NFNFR19VbDlsNmpRamZoRlg5WGpMR1dkRjNDaW9Ga2tRalVsRm9XMW9HNm50YTNLYkI2VjJRZEtKc3FUR3ZuOGoteFJNTU16YUl6LUcxNGlWWTUyR1JVX212TF9n?oc=5",
+      "topics": [],
+      "news_topics": [
+        "melting"
+      ],
+      "note": "해외 용융·저탄소 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
+      "id": "news:df3cfe8199b5bdad290fb3f8",
+      "title": "glasstec 2026 in review: business, networking and fresh impetus for the glass sector",
+      "source": "glassonweb.com",
+      "source_url": "https://www.glassonweb.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVmRmZHJGZWJRYm9nVnFvNF9jcl9uUU1yVEFWR0QzMEpnNFROVGdtaWVGN2ZqSzd5OUJGbE9fVk10RVZHbHRGNEpDc01aOHZNOFNoZDVUblNPcGhzdGRhZ0tURG9nQ29RN2pqaUJrV0ROMUtHZUFlT0VoMzRjUHptSUdHVk5DWmV0YUNYQU5NcG1qbWU0bDMwblIzQXBnel96YmNvUVZB?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-02T06:42:01+00:00"
+    },
+    {
+      "id": "news:7e3f5d9adbc04c35cba129a4",
+      "title": "Şişecam Showcased Its Advanced Solar Glass Solutions at RE+ Fair",
+      "source": "glassonweb.com",
+      "source_url": "https://www.glassonweb.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa1laU0NyNmlwWE9aREFRSWZheDFIMnZmTjRsSkZLUENyQTFOTTZSbTllVTVtYk16VGNHeHZPaWtBRkZVX0JLQWVZakRVMk9HR05HY3ZpSE1ySW9OZElIYklLZ2ZBTGQzT2t6RlpoNnQyRXMzVWtaZUpLYnNySzRrQnNkU2VPWXI5QVh2dnBHbEdlcXdWZ0c0?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
       "kind": "discovery",
       "priority": "원문 확인",
       "first_seen": "2026-12-02T06:42:01+00:00"
@@ -2720,24 +3134,6 @@
       "first_seen": "2026-12-02T06:42:01+00:00"
     },
     {
-      "id": "news:c1e0c7a120f95d50e653304b",
-      "title": "- The American Ceramic Society",
-      "source": "The American Ceramic Society",
-      "source_url": "https://ceramics.org",
-      "source_type": "산업·학술 전문매체",
-      "region": "global",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Kd0hqSFBzdDlmS01sLWxoWXZfUXVsMnp1Nm15RkVkb3lWcEdsWHdtbFZPRC1GVkszWHdYTGVrZ1dCVkMycFE?oc=5",
-      "topics": [],
-      "news_topics": [
-        "other"
-      ],
-      "note": "해외 연구기관·학회 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
-      "kind": "discovery",
-      "priority": "원문 확인",
-      "first_seen": "2026-12-02T06:42:01+00:00"
-    },
-    {
       "id": "news:5666906f7fc5a81d99199610",
       "title": "HORN Glass Industries will be exhibiting at UzGlass Expo",
       "source": "GlassOnline.com",
@@ -2772,24 +3168,6 @@
       "kind": "discovery",
       "priority": "원문 확인",
       "first_seen": "2026-12-02T06:43:19+00:00"
-    },
-    {
-      "id": "news:1713cfd7a30c3a7db9bc1733",
-      "title": "International Glass News",
-      "source": "Glassglobal",
-      "source_url": "https://www.glassglobal.com",
-      "source_type": "산업·학술 전문매체",
-      "region": "global",
-      "date": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1hcmFhVW1ZR0tvb2lZMFZ1S3hrOFQ5Qi1BSjFDMG12U3I5RUtmeGQ1VkNYTkVGWFBXeVRDRFVzYVNIWEhka24zXw?oc=5",
-      "topics": [],
-      "news_topics": [
-        "other"
-      ],
-      "note": "해외 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
-      "kind": "discovery",
-      "priority": "원문 확인",
-      "first_seen": "2026-12-03T01:54:38+00:00"
     },
     {
       "id": "news:e8125c669196dbf383949c3f",
@@ -2844,6 +3222,24 @@
       "kind": "discovery",
       "priority": "원문 확인",
       "first_seen": "2026-12-03T01:54:38+00:00"
+    },
+    {
+      "id": "news:652f902bfa9dc83609f3351d",
+      "title": "The Best Smart Glasses We've Tested for 2026",
+      "source": "PCMag",
+      "source_url": "https://www.pcmag.com",
+      "source_type": "언론·기타 공개 매체",
+      "region": "global",
+      "date": "2026-11-25",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KTm1lUlBmaUNlNnVmYnBHS2NiYjdMSUxwRHhaaFVhcXhBZ1lQdURpc2xqTkstOEx1dGZjZzRWNnp0SjRMX1dETWI2NkFPclk3aUpUUk5lOUYydi1YTGE4?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
     },
     {
       "id": "news:2d0e3f7a4b7d7be2525c56b1",
@@ -2972,6 +3368,24 @@
       "kind": "discovery",
       "priority": "원문 확인",
       "first_seen": "2026-12-02T06:43:19+00:00"
+    },
+    {
+      "id": "news:e1dc63e747c30c1ec52cb014",
+      "title": "Glas Trösch at BAU 2027: The full range of contemporary glass solutions",
+      "source": "glassonweb.com",
+      "source_url": "https://www.glassonweb.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-11-24",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd29KNkE2WVlIZ1BZQXRHLVU3Wi1KYzdkM2ctOUY2aW80b2UyNkJ0V2FSLTR6VVRjbjMzTllrVjlUbko3N0N4alc0ZnFybHNuelFKNXJheFFRaG5qcmwzbTNmTlFNRXdQWTJmV0UzcHZJaTUzMVhyQXc3cFRlSkxtbnR2UVdrRkRMQ3Z1SXhXMWVOSnd3UE5N?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
     },
     {
       "id": "news:4dc4b8977adb577c0691a117",
@@ -3248,6 +3662,24 @@
       "first_seen": "2026-12-02T06:43:19+00:00"
     },
     {
+      "id": "news:a34af820666b5ad5ba7d6d3a",
+      "title": "Readying for sweater weather: Inside the ‘knitted’ glass sculptures of artist Carol Milne",
+      "source": "The American Ceramic Society",
+      "source_url": "https://ceramics.org",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-11-17",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQnd0ZWFLbXZyRXBrU2dqeDN6cjEtdF9NN2tBSEU4bERmMk51RW1qcmdua0FFVFVGRkRuYTZ0UHhodEZpOVY2cWVUWVg3SFBZMkkyaGk3bFFhbzNZSXBtdXVxY2YwV1N2UnY5QkZ0UndzQ1JDdFFpMUctbEJfRXotMVlBUQ?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 연구기관·학회 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
       "id": "news:7e6b211c95d8d6810bfdddbe",
       "title": "ZAK Glass Technology Expo",
       "source": "glassonweb.com",
@@ -3301,6 +3733,24 @@
       "kind": "discovery",
       "priority": "원문 확인",
       "first_seen": "2026-12-02T06:42:01+00:00"
+    },
+    {
+      "id": "news:53c231daa50b9bdaa9036ea0",
+      "title": "Fostering dialogue across the glass industry: VITRUM 2027 at the GIMAV–ICE Buyers Days",
+      "source": "glassonweb.com",
+      "source_url": "http://www.glassonweb.com",
+      "source_type": "산업·학술 전문매체",
+      "region": "global",
+      "date": "2026-11-16",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcWFRaTB3NllqRXhqb1pWSi1xMmhjNTQ4R2hFSmxlR00tbkpMaC03RHdvVS1PS0pVQWxrMmNISFE1M3hIa1JlSEV3YlpHYWZHbmIwOWVwcTR3MHZLbkJ3Y0doaEhDZ1hXcGVtODR1M1ZoekVoUnV6Y0FMS1BtTjh4ODNoTVZqRW5IWEdaYXcwaUgtaEotUkRFX0NiTFU4c0ktbWpidDVOTHA?oc=5",
+      "topics": [],
+      "news_topics": [
+        "industry"
+      ],
+      "note": "해외 유리 전문지 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
     },
     {
       "id": "news:1ec0c582b4ea889d2aa1bce9",
@@ -3758,6 +4208,24 @@
       "first_seen": "2026-12-02T06:42:01+00:00"
     },
     {
+      "id": "news:b25cd3e93cc3b306b34e2008",
+      "title": "Jinjing Technology (600586): Divesting soda ash assets to focus on coated glass",
+      "source": "富途牛牛",
+      "source_url": "https://news.futunn.com",
+      "source_type": "언론·기타 공개 매체",
+      "region": "global",
+      "date": "2026-11-01",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT21NVURLaEtiaTZKMWN4YjAyMHJReDZSRi1ndlB3Wi1oYWc5X3BkbHptYVEycUw3VlpHdk8zNlloczEzRjVadXotQ0xLR0V5X0ZkSGJDai1RQkpXLUNxbzFfQkZCWGV2Q0ZJUXVzNVFDWm1kVWpJOWNxdVRLSk5ONzZyNS1xam4yUWtPRWFFajNodUlnWGs4OVJGakR1dVlUbkx0MUZJT2JjUQ?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
       "id": "news:79cadbe366233a4fdb42a0ff",
       "title": "Glass Cells of Atoms Offer a New Path to Smarter, Cheaper Sensors",
       "source": "Tech Briefs",
@@ -4047,6 +4515,42 @@
       "kind": "discovery",
       "priority": "원문 확인",
       "first_seen": "2026-12-02T06:42:01+00:00"
+    },
+    {
+      "id": "news:326cd1bb4b7b5673ed9bc30c",
+      "title": "Amorphous solid - Transparent Glasses",
+      "source": "Britannica",
+      "source_url": "https://www.britannica.com",
+      "source_type": "언론·기타 공개 매체",
+      "region": "global",
+      "date": "2026-10-15",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01UWJzejNnUUk3WmQ4N2FnMHZ2NVBxcVFiV1hoS3N6Z0JFa3ZxTy01WW0yZjFmN21jejdya0xfUWx6MXVHZEo5V25EQTdrQm1pbXNHNlVPZVptWEIwdDlabktlazZ6UlBROFlfSzF2M2lzRk12MTlkeUxn?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
+    },
+    {
+      "id": "news:043cbd0eb79798a50e0e9991",
+      "title": "AGY Glass Fiber Yarn Provides the Foundation for New High-Performance Tropicana Field Roof",
+      "source": "Business Wire",
+      "source_url": "https://www.businesswire.com",
+      "source_type": "언론·기타 공개 매체",
+      "region": "global",
+      "date": "2026-10-14",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOUx4cDdEUU81OHRVR3VlTGhyLURKaTMyY3FtNEs4cDJlSmFQbmZyT0RsVXFuYmVpdV9FU0FnOEFzamdYMm14a0pUVzE3U0ZubXp1eDVrTFpuWUF2dTgwUGI3dC02VkVqbGVNdER5aW1Ob194NVIwZjBMZVRxcXM0YkU1MDZJQkp4OUtPZ3RpVnJnUWF2TlgwcVNmSEdYVlBmbW1ReTlQMXJhQzFuZHB5ZlJ4eUtfWlVPUEwwUjE3VFliUXBQS29Kd3d6ZHhFQmFKeHhhcFdGWHpQWUUtOVFucg?oc=5",
+      "topics": [],
+      "news_topics": [
+        "other"
+      ],
+      "note": "해외 첨단유리·산업 · 공개 검색 RSS에서 발견한 기사. 매체 게시일 및 기사 본문은 원문에서 재확인.",
+      "kind": "discovery",
+      "priority": "원문 확인",
+      "first_seen": "2026-12-04T01:55:50+00:00"
     },
     {
       "id": "news:ba58356403df49655773ae3c",
@@ -4356,8 +4860,8 @@
       "kind": "curated",
       "recurring": true,
       "source_check": "ok",
-      "last_attempt": "2026-12-03",
-      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-04",
+      "last_checked": "2026-12-04",
       "changed": false
     },
     {
@@ -4388,8 +4892,8 @@
       "kind": "curated",
       "recurring": true,
       "source_check": "ok",
-      "last_attempt": "2026-12-03",
-      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-04",
+      "last_checked": "2026-12-04",
       "changed": false
     },
     {
@@ -4420,8 +4924,8 @@
       "kind": "curated",
       "recurring": true,
       "source_check": "ok",
-      "last_attempt": "2026-12-03",
-      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-04",
+      "last_checked": "2026-12-04",
       "changed": false
     },
     {
@@ -4452,7 +4956,7 @@
       "kind": "curated",
       "recurring": true,
       "source_check": "error",
-      "last_attempt": "2026-12-03",
+      "last_attempt": "2026-12-04",
       "last_checked": "",
       "changed": false
     },
@@ -4485,8 +4989,8 @@
       "kind": "curated",
       "recurring": true,
       "source_check": "ok",
-      "last_attempt": "2026-12-03",
-      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-04",
+      "last_checked": "2026-12-04",
       "changed": false
     },
     {
@@ -4518,7 +5022,7 @@
       "kind": "curated",
       "recurring": true,
       "source_check": "error",
-      "last_attempt": "2026-12-03",
+      "last_attempt": "2026-12-04",
       "last_checked": "",
       "changed": false
     },
@@ -4551,7 +5055,7 @@
       "kind": "curated",
       "recurring": true,
       "source_check": "error",
-      "last_attempt": "2026-12-03",
+      "last_attempt": "2026-12-04",
       "last_checked": "",
       "changed": false
     },
@@ -4586,8 +5090,8 @@
         "foundation"
       ],
       "source_check": "ok",
-      "last_attempt": "2026-12-03",
-      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-04",
+      "last_checked": "2026-12-04",
       "changed": false
     },
     {
@@ -4618,8 +5122,8 @@
       "kind": "curated",
       "recurring": true,
       "source_check": "ok",
-      "last_attempt": "2026-12-03",
-      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-04",
+      "last_checked": "2026-12-04",
       "changed": false
     },
     {
@@ -4650,8 +5154,8 @@
       "kind": "curated",
       "recurring": true,
       "source_check": "ok",
-      "last_attempt": "2026-12-03",
-      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-04",
+      "last_checked": "2026-12-04",
       "changed": false
     },
     {
@@ -4682,8 +5186,8 @@
       "kind": "curated",
       "recurring": true,
       "source_check": "ok",
-      "last_attempt": "2026-12-03",
-      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-04",
+      "last_checked": "2026-12-04",
       "changed": false
     },
     {
@@ -4714,8 +5218,8 @@
       "kind": "curated",
       "recurring": true,
       "source_check": "ok",
-      "last_attempt": "2026-12-03",
-      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-04",
+      "last_checked": "2026-12-04",
       "changed": false
     },
     {
@@ -4746,8 +5250,8 @@
       "kind": "curated",
       "recurring": true,
       "source_check": "ok",
-      "last_attempt": "2026-12-03",
-      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-04",
+      "last_checked": "2026-12-04",
       "changed": false
     },
     {
@@ -4778,8 +5282,8 @@
       "kind": "curated",
       "recurring": true,
       "source_check": "ok",
-      "last_attempt": "2026-12-03",
-      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-04",
+      "last_checked": "2026-12-04",
       "changed": false
     },
     {
@@ -4809,8 +5313,8 @@
       "kind": "curated",
       "recurring": true,
       "source_check": "ok",
-      "last_attempt": "2026-12-03",
-      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-04",
+      "last_checked": "2026-12-04",
       "changed": false
     },
     {
@@ -4840,8 +5344,8 @@
       "kind": "curated",
       "recurring": true,
       "source_check": "ok",
-      "last_attempt": "2026-12-03",
-      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-04",
+      "last_checked": "2026-12-04",
       "changed": false
     },
     {
@@ -4871,8 +5375,8 @@
       "kind": "curated",
       "recurring": true,
       "source_check": "ok",
-      "last_attempt": "2026-12-03",
-      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-04",
+      "last_checked": "2026-12-04",
       "changed": false
     },
     {
@@ -4903,75 +5407,75 @@
       "kind": "curated",
       "recurring": true,
       "source_check": "ok",
-      "last_attempt": "2026-12-03",
-      "last_checked": "2026-12-03",
+      "last_attempt": "2026-12-04",
+      "last_checked": "2026-12-04",
       "changed": false
     }
   ],
   "funding_watch": {
     "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=020279": {
       "hash": "6432e0ad8a1014f4c6603a4628e734a5944a8da94c3f181bc8d73c3fcaccbda8",
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-04"
     },
     "https://www.kosaf.go.kr/ko/scholar.do?naviParam=JH%2C04%2C09%2C01&pg=scholarship05_24_01&ttab1=1": {
       "hash": "99c23e9b87657beabc31361e8cd6588f4e3742be0090c5fb83914ae784763113",
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-04"
     },
     "https://www.kosaf.go.kr/ko/notice.do?mode=view&page=5&seqNo=20768": {
       "hash": "71ba6fe526e86975e6fd4a3ba81024847321713196fdd0c7fed0a3c99bebeb56",
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-04"
     },
     "https://isaac.kau.ac.kr/academic/scholarship.php": {},
     "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=57742121": {
       "hash": "1e174f8f24a3fdc98652cdd553c70199b4a288dea3ced16b36ae1281deb4d77e",
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-04"
     },
     "https://ceramics.org/award/norbert-j-kreidl-award-glass-optical-materials-division/": {},
     "https://ceramics.org/award/varshneya-mauro-jain-guru-chela-travel-fund-glass-optical-materials-division/": {},
     "https://foundation.ceramics.org/student-resources/student-travel-grants/ecers-summer-school-travel-grants/": {
       "hash": "593696eebed3b7e643d2ee9df426e3fa108c595a537467f79c78acd4e33815cf",
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-04"
     },
     "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=018204": {
       "hash": "9a5c215804dd3bc996f6df756c24e526415b0424bd390066f0ad53b904e52237",
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-04"
     },
     "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=020276": {
       "hash": "90ad9a06a9dd3730ab87cd4bfd96bcb5ae9f36097c5d6583d7011e660fa64407",
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-04"
     },
     "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship": {
       "hash": "8eea5a82c69943e825d22a22de99469f4790d260a56d235d0a06afe1ada00421",
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-04"
     },
     "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2027": {
       "hash": "2cb094a90cbe102c160ecc258db928cc1cf97a788f1e0d7b546b61806cd57b80",
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-04"
     },
     "https://www.fulbright.or.kr/grant/postdoc/": {
       "hash": "3afbac343f93245cbd5376b2c94f2b02fe9143c9ddaf5175582c1212363fffd8",
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-04"
     },
     "https://www.jsps.go.jp/english/e-fellow/e-ippan/appliguidelines.html": {
       "hash": "4fa7c20f36cfa570c7b82fc483ee0695a3a40d41dc318a7773c3a7cc1310baa8",
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-04"
     },
     "https://www.niied.go.kr/convert/preview/1775717246380/index.html": {
       "hash": "5ea765b4f2c25f49912ea178684d4be1358b477ad3af84e79976c2c1032aa4d3",
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-04"
     },
     "https://www.fulbright.or.kr/grant/graduatestem/": {
       "hash": "1a17df8854681995cb5875576a3857f45f1dac2e8f0d0ed1c6915d63a5890b8a",
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-04"
     },
     "https://www.iljufoundation.org/html/scholarship/fs/detail/ussk.do?ssap20Seq=1521": {
       "hash": "e73ccb0eeb8ffd07a339aafe0338fa3b2a431f971f17985ba78d312ab1530629",
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-04"
     },
     "https://www.niied.go.kr/web/main/nid/niied_board/5819": {
       "hash": "9685b7d0107c51399a2ec3d3d2fa89a05183c424617119828327c824a733c71b",
-      "last_checked": "2026-12-03"
+      "last_checked": "2026-12-04"
     }
   },
-  "funding_checked_at": "2026-12-03"
+  "funding_checked_at": "2026-12-04"
 }
